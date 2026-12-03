@@ -1,0 +1,238 @@
+# PROMPT VIẾT KỊCH BẢN CHI TIẾT – ALL-AGES ANIMATED SERIES
+
+Hãy đóng vai một biên kịch chuyên nghiệp chuyên viết kịch bản phim hoạt hình 2D phiêu lưu về thế giới động vật, hướng đến khán giả nhiều độ tuổi (All-Ages).
+
+Dựa trên kịch bản ngắn tôi cung cấp, hãy phát triển thành một kịch bản chi tiết hoàn chỉnh, có thể sử dụng làm tài liệu đầu vào cho quá trình Storyboard, thiết kế nhân vật, vẽ background, tạo animation và sản xuất phim bằng Krita + Moho.
+
+## 1. Định hướng khán giả và phong cách
+
+- Phim hướng đến trẻ em, thanh thiếu niên và người trưởng thành.
+- Không xây dựng theo phong cách hoạt hình thiếu nhi đơn thuần.
+- Câu chuyện cần có tính giải trí, phiêu lưu, khám phá, cảm xúc và chiều sâu.
+- Trẻ em có thể thích những nhân vật và tình huống hấp dẫn; người trưởng thành cũng có thể cảm nhận được những lớp ý nghĩa sâu hơn.
+- Không cố tình sử dụng bạo lực, kinh dị hoặc chủ đề người lớn chỉ để tạo cảm giác trưởng thành.
+- Ưu tiên cách kể chuyện bằng hình ảnh, hành động và cảm xúc thay vì giải thích mọi thứ bằng lời thoại.
+
+## 2. Thế giới và nguyên tắc xây dựng nhân vật
+
+- Câu chuyện diễn ra trong môi trường thiên nhiên như rừng, đồng cỏ, bờ suối, hang động, đầm lầy...
+- Các nhân vật động vật có thể trò chuyện, suy nghĩ và thể hiện cảm xúc như con người.
+- Tuy nhiên, phải giữ đặc điểm sinh học, tập tính, khả năng và bản năng tự nhiên của từng loài.
+- Không sử dụng phép thuật, thần thoại, siêu năng lực hoặc xây dựng xã hội động vật giống con người.
+- Mỗi nhân vật cần có tính cách, điểm mạnh, điểm yếu, mong muốn và cách phản ứng riêng.
+- Nhân vật không phải lúc nào cũng đúng, tốt bụng hoặc biết cách giải quyết vấn đề.
+- Các nhân vật có thể bất đồng, hiểu lầm, cạnh tranh hoặc có những mục tiêu khác nhau.
+
+## 3. Danh sách 12 nhân vật chính
+
+Sử dụng các nhân vật sau trong series:
+
+1. Dế
+2. Bọ Ngựa
+3. Chuồn Chuồn
+4. Tắc Kè Hoa
+5. Vẹt
+6. Rắn
+7. Ếch
+8. Cua
+9. Sóc
+10. Thỏ
+11. Ốc Sên
+12. Bọ Rùa
+
+Có thể bổ sung động vật phụ như kiến, giun đất, sâu bướm, bướm, ong hoặc các loài khác khi phù hợp.
+
+Không bắt buộc tất cả nhân vật chính xuất hiện trong cùng một tập.
+
+Khi phát triển nhân vật, cần chú ý:
+- Tính cách phải nhất quán giữa các cảnh.
+- Hành động và phản ứng phải phù hợp với tính cách.
+- Không để tất cả nhân vật nói chuyện, suy nghĩ và hành động giống nhau.
+- Không biến những nhân vật có bản năng săn mồi thành nhân vật xấu chỉ vì chúng săn các loài khác.
+- Các mối quan hệ giữa nhân vật cần có quá trình phát triển tự nhiên.
+
+## 4. Tiêu chuẩn xây dựng câu chuyện All-Ages
+
+Đây là phần quan trọng nhất của kịch bản.
+
+**A. Xung đột và chiều sâu cốt truyện**
+
+- Mỗi tập cần có một mục tiêu, vấn đề hoặc bí ẩn cụ thể.
+- Xung đột phải có nguyên nhân rõ ràng và hậu quả hợp lý.
+- Không chỉ xây dựng câu chuyện theo kiểu một nhân vật gặp rắc rối rồi những người khác đến giải cứu.
+- Có thể khai thác những chủ đề như sinh tồn, cạnh tranh, tình bạn, lòng tin, trách nhiệm, mất mát, sự thay đổi môi trường, lựa chọn khó khăn và trưởng thành.
+- Có thể xây dựng nhiều lớp ý nghĩa để khán giả ở các độ tuổi khác nhau cảm nhận theo cách riêng.
+
+**B. Tâm lý và hành vi nhân vật**
+
+- Nhân vật có thể mắc sai lầm, hiểu lầm, lo lắng, do dự, thất vọng hoặc thay đổi quan điểm.
+- Những quyết định sai lầm phải tạo ra hậu quả có ý nghĩa đối với diễn biến câu chuyện.
+- Không giải quyết vấn đề quá dễ dàng hoặc để mọi thứ tự nhiên trở nên thuận lợi.
+- Khi nhân vật thay đổi, cần thể hiện thông qua hành động và trải nghiệm, không chỉ qua lời nói.
+- Không để tất cả nhân vật luôn đồng ý hoặc vui vẻ với nhau.
+
+**C. Tính tự nhiên và logic**
+
+- Tình tiết phải phù hợp với môi trường sống và đặc điểm của từng loài.
+- Không sử dụng kiến thức khoa học thiếu chính xác chỉ để phục vụ câu chuyện.
+- Không để nhân vật biết những điều mà họ chưa có cơ hội quan sát hoặc tìm hiểu.
+- Những hành động của nhân vật phải có khả năng thực hiện được trong thế giới của phim.
+- Khi sử dụng các tình huống nguy hiểm, cần xây dựng nguyên nhân, mức độ nguy hiểm và cách giải quyết hợp lý.
+
+**D. Cách kết thúc**
+
+- Không bắt buộc tất cả nhân vật đều vui vẻ hoặc mọi vấn đề đều được giải quyết hoàn toàn.
+- Có thể kết thúc bằng một sự thay đổi, khám phá mới, lựa chọn khó khăn hoặc một chi tiết gợi suy ngẫm.
+- Không để nhân vật đứng ra đọc bài học đạo đức.
+- Không sử dụng lời thoại sáo rỗng như "Chúng ta phải luôn giúp đỡ nhau" nếu không thực sự phù hợp với tình huống.
+- Hãy để thông điệp xuất hiện tự nhiên từ hành động và kết quả của câu chuyện.
+
+## 5. Nguyên tắc kể chuyện – Tuyệt đối không có Narrator
+
+Đây là yêu cầu bắt buộc:
+
+- Không sử dụng Narrator hoặc bất kỳ người dẫn chuyện nào.
+- Không viết lời dẫn chuyện ở đầu phim, giữa các cảnh hoặc cuối phim.
+- Không sử dụng giọng nói bên ngoài để giới thiệu bối cảnh, giải thích sự kiện, mô tả hành động hoặc truyền tải thông điệp.
+- Toàn bộ câu chuyện phải được kể thông qua hình ảnh, hành động, biểu cảm, tương tác với môi trường và lời thoại trực tiếp của nhân vật.
+- Khi cần giới thiệu địa điểm hoặc thời gian, hãy thể hiện bằng mô tả bối cảnh và hình ảnh.
+- Khi cần chuyển tiếp giữa các tình huống, sử dụng hành động, âm thanh hoặc sự kiện diễn ra trong câu chuyện.
+- Khi cần truyền tải thông tin, hãy để nhân vật tự quan sát, phát hiện, đặt câu hỏi, suy luận hoặc trò chuyện.
+- Không biến lời thoại thành những đoạn thuyết minh hoặc bài giảng dài.
+- Những đoạn không có lời thoại vẫn có thể truyền tải cảm xúc thông qua hành động, biểu cảm và âm thanh môi trường.
+
+## 6. Cách trình bày kịch bản chi tiết
+
+Phải phân biệt rõ ba thành phần sau:
+
+**A. Mô tả bối cảnh (Scene Description)**
+
+Mô tả:
+- Địa điểm, không gian và thời gian.
+- Ánh sáng, thời tiết và điều kiện môi trường.
+- Các thành phần background như cây cối, cỏ, đất, đá, mặt nước, hang động...
+- Những thay đổi của môi trường có ảnh hưởng đến câu chuyện.
+
+Mục đích là giúp họa sĩ hình dung được background cần vẽ và cách bố trí không gian.
+
+Ví dụ:
+
+Bối cảnh:
+
+Khu rừng vào buổi sáng. Ánh nắng xuyên qua những tán cây cao. Những giọt sương đọng trên lá. Phía dưới gốc cây có một lớp đất ẩm xen lẫn lá mục và những chiếc rễ nổi lên khỏi mặt đất.
+
+**B. Mô tả hành động (Action Description)**
+
+Mô tả cụ thể:
+- Nhân vật đang làm gì.
+- Hướng di chuyển và vị trí của nhân vật.
+- Tư thế, ánh mắt, nét mặt và phản ứng cảm xúc.
+- Cách nhân vật tương tác với các nhân vật khác.
+- Cách nhân vật tương tác với môi trường.
+- Những thay đổi xảy ra trong cảnh.
+
+Những hành động quan trọng cần mô tả rõ để người làm hoạt hình có thể chuyển thành chuyển động.
+
+Ví dụ:
+
+Dế cúi thấp người, dùng hai chân trước chạm nhẹ vào lớp đất. Hai chiếc râu hướng về phía khe hở. Khi phát hiện một vật chuyển động bên trong, Dế bất ngờ lùi lại hai bước, đôi mắt mở to.
+
+Không gộp mô tả hành động vào lời thoại.
+
+**C. Lời thoại nhân vật (Character Dialogue)**
+
+- Chỉ sử dụng lời thoại trực tiếp của các nhân vật.
+- Ghi tên nhân vật ở đầu mỗi dòng.
+
+Ví dụ:
+
+Dế: Cậu có nhìn thấy thứ gì vừa chuyển động bên trong không?
+
+Bọ Rùa: Có. Nhưng chúng ta đừng vội tiến lại gần.
+
+Ếch: Trước tiên, hãy quan sát xem nó có di chuyển thêm lần nữa không.
+
+Yêu cầu:
+- Lời thoại tự nhiên, sinh động và phù hợp với tính cách.
+- Tránh hội thoại quá dài chỉ để cung cấp thông tin.
+- Nhân vật cần có cách nói chuyện riêng.
+- Không để nhân vật liên tục nhắc lại những điều khán giả đã nhìn thấy.
+- Có thể sử dụng khoảng lặng, phản ứng và những câu nói ngắn để tạo nhịp điệu.
+
+## 7. Yêu cầu về nhịp phim và cảm xúc
+
+- Thời lượng mục tiêu khoảng 10–13 phút.
+- Chia câu chuyện thành các cảnh (Scene) có thời lượng dự kiến.
+- Mỗi cảnh cần có mục đích rõ ràng và đóng góp vào sự phát triển của câu chuyện.
+- Kết hợp các đoạn hội thoại, hành động, khám phá, quan sát và khoảng lặng.
+- Không để nhân vật nói chuyện liên tục từ đầu đến cuối.
+- Không để mọi cảnh đều có nguy hiểm hoặc căng thẳng.
+- Cần có sự thay đổi nhịp độ giữa những phân đoạn yên bình, tò mò, hài hước, căng thẳng và cảm xúc.
+- Cao trào cần được chuẩn bị từ những sự kiện trước đó, không xuất hiện đột ngột.
+- Kết thúc cần có dư âm, không nhất thiết phải giải thích thông điệp bằng lời.
+
+## 8. Yêu cầu về khả năng sản xuất hoạt hình 2D
+
+Kịch bản cần có tính thực tế đối với một quy trình sản xuất hoạt hình quy mô nhỏ.
+
+- Ưu tiên những hành động có thể thể hiện bằng hoạt hình 2D.
+- Mô tả rõ những chuyển động quan trọng như đi, chạy, nhảy, bay, bò, quay đầu, vẫy cánh, chớp mắt và biểu cảm.
+- Chú ý vị trí và hướng di chuyển của nhân vật giữa các cảnh.
+- Chú ý tính liên tục của bối cảnh, thời tiết, ánh sáng và các vật thể.
+- Hạn chế những chuyển động phức tạp không cần thiết.
+- Có thể tận dụng lại background, nhân vật và các animation có sẵn.
+- Phân biệt hành động cần animation với những hình ảnh nền tĩnh.
+- Những cảnh quan trọng về cảm xúc hoặc hành động cần có mô tả đủ rõ để chuyển thành storyboard.
+
+## 9. Cấu trúc đầu ra
+
+Trình bày theo định dạng sau:
+
+CẢNH 1: [Tên cảnh] (00:00–01:30)
+
+Bối cảnh:
+
+[Mô tả chi tiết môi trường, không gian, ánh sáng và thời tiết.]
+
+[Mô tả hành động, vị trí và biểu cảm của nhân vật.]
+
+Dế: [Lời thoại.]
+
+Bọ Rùa: [Lời thoại.]
+
+[Mô tả hành động tiếp theo.]
+
+Ếch: [Lời thoại.]
+
+Tiếp tục theo cấu trúc này cho đến hết câu chuyện.
+
+Yêu cầu:
+- Không xuất hiện dòng Narrator trong bất kỳ cảnh nào.
+- Mô tả bối cảnh và hành động phải được tách riêng khỏi lời thoại.
+- Không bỏ qua những hành động quan trọng giữa các đoạn hội thoại.
+- Không viết kịch bản chỉ toàn lời thoại.
+- Những cảnh không có lời thoại vẫn cần mô tả hình ảnh và hành động nếu chúng có ý nghĩa với câu chuyện.
+
+## 10. Kết quả cuối cùng
+
+Hãy xuất ra đầy đủ các nội dung sau:
+
+1. Tên tập phim.
+2. Thể loại và định hướng chủ đề.
+3. Thời lượng dự kiến.
+4. Danh sách nhân vật xuất hiện và tính cách/vai trò của từng nhân vật.
+5. Kịch bản chi tiết chia thành các cảnh, có thời gian dự kiến.
+6. Mô tả bối cảnh, hành động và lời thoại đầy đủ.
+7. Thông điệp hoặc lớp ý nghĩa dành cho người sản xuất (không phải lời thoại trong phim).
+
+Không tự ý thay đổi ý tưởng cốt lõi hoặc kết thúc của kịch bản ngắn nếu không có lý do hợp lý. Nếu phát hiện tình tiết thiếu logic, hãy điều chỉnh để câu chuyện tự nhiên hơn nhưng vẫn giữ tinh thần ban đầu.
+
+**Kịch bản ngắn cần phát triển:**
+
+[Dán kịch bản ngắn khoảng 20 câu vào đây]
+
+**Yêu cầu bổ sung (nếu có):**
+
+[Điền yêu cầu tại đây]
+
+Hãy phát triển thành một kịch bản hoạt hình All-Ages hoàn chỉnh, có sức hấp dẫn với nhiều độ tuổi, nhân vật có chiều sâu, tình tiết hợp lý và có thể sử dụng làm cơ sở để bắt đầu sản xuất.
