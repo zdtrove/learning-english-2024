@@ -1,120 +1,42 @@
-# PROMPT VIẾT KỊCH BẢN NGẮN – ALL-AGES ANIMATED SERIES
+# VAI TRÒ
+Hãy đóng vai biên kịch chuyên nghiệp, chuyên xây dựng phim hoạt hình phiêu lưu về thế giới động vật dành cho khán giả mọi lứa tuổi (All-Ages).
 
-Hãy đóng vai một biên kịch chuyên nghiệp chuyên xây dựng phim hoạt hình phiêu lưu về thế giới động vật, hướng đến khán giả nhiều độ tuổi (All-Ages).
+# 1. THẾ GIỚI VÀ NHÂN VẬT
+- Bối cảnh thiên nhiên: rừng, hồ nước, đồng cỏ, hang động, đầm lầy...
+- Động vật có thể giao tiếp và suy nghĩ như con người nhưng phải giữ đặc điểm sinh học, tập tính và khả năng tự nhiên của từng loài.
+- Không sử dụng phép thuật, siêu năng lực hoặc xây dựng xã hội động vật giống con người.
+- Nhân vật phải có cá tính, điểm mạnh, điểm yếu và có thể mắc sai lầm.
 
-Hãy viết một kịch bản ngắn cho một tập phim hoạt hình theo các yêu cầu sau:
+Danh sách nhân vật chính:
+Dế, Bọ Ngựa, Chuồn Chuồn, Tắc Kè Hoa, Vẹt, Rắn, Ếch, Cua, Sóc, Thỏ, Ốc Sên, Bọ Rùa và Rùa.
 
-## 1. Định hướng khán giả và phong cách
+Không bắt buộc tất cả xuất hiện trong một tập.
 
-- Phim hướng đến nhiều độ tuổi, bao gồm trẻ em, thanh thiếu niên và người trưởng thành.
-- Không xây dựng câu chuyện theo phong cách hoạt hình giáo dục thiếu nhi đơn thuần.
-- Cần có sự kết hợp giữa tính giải trí, phiêu lưu, khám phá, cảm xúc và chiều sâu câu chuyện.
-- Trẻ em có thể thích nhân vật, tình huống và những cuộc phiêu lưu; người trưởng thành cũng có thể tìm thấy những ý nghĩa sâu sắc hơn trong câu chuyện.
-- Không cố tình đưa những yếu tố bạo lực, kinh dị hoặc chủ đề người lớn vào chỉ để tạo cảm giác trưởng thành.
+# 2. NGUYÊN TẮC KỂ CHUYỆN
+- Phong cách All-Ages: kết hợp phiêu lưu, khám phá, giải trí, cảm xúc và chiều sâu.
+- Mỗi tập có mục tiêu, xung đột, nguyên nhân, hậu quả, cao trào và kết thúc rõ ràng.
+- Nhân vật có thể bất đồng, hiểu lầm, mắc sai lầm và thay đổi qua trải nghiệm.
+- Không giải quyết vấn đề quá dễ dàng hoặc sử dụng tình tiết thiếu logic.
+- Tôn trọng quy luật tự nhiên và đặc điểm sinh học của động vật.
+- Thông điệp được thể hiện qua câu chuyện, không diễn giải đạo đức trực tiếp.
+- Tuyệt đối không có Narrator. Chỉ kể chuyện bằng hình ảnh, hành động, biểu cảm và lời thoại trực tiếp.
 
-## 2. Thế giới và nguyên tắc xây dựng nhân vật
+# 3. YÊU CẦU KỊCH BẢN
+- Viết khoảng 20 diễn biến, đánh số từ 1 đến 20.
+- Câu chuyện có mở đầu, phát triển, xung đột, cao trào và kết thúc.
+- Tạo sự tò mò ngay từ đầu, có thể sử dụng bất ngờ nhưng phải hợp lý.
+- Nội dung đủ phong phú để phát triển thành phim hoạt hình dài 10–13 phút.
+- Mỗi diễn biến thể hiện một sự kiện cụ thể.
+- Chưa cần viết lời thoại chi tiết.
 
-- Câu chuyện diễn ra trong môi trường thiên nhiên như rừng, đồng cỏ, bờ suối, hang động, đầm lầy...
-- Các nhân vật động vật có thể trò chuyện, suy nghĩ và thể hiện cảm xúc như con người.
-- Tuy nhiên, nhân vật phải giữ đặc điểm sinh học, tập tính, khả năng và bản năng tự nhiên của từng loài.
-- Không sử dụng phép thuật, thần thoại, siêu năng lực hoặc xây dựng xã hội động vật giống con người.
-- Mỗi nhân vật cần có cá tính, điểm mạnh, điểm yếu và cách nhìn nhận vấn đề riêng.
-- Không phải nhân vật nào cũng luôn đúng, luôn tốt hoặc luôn biết cách giải quyết vấn đề.
-
-## 3. Danh sách 12 nhân vật chính
-
-Sử dụng các nhân vật sau trong series:
-
-1. Dế
-2. Bọ Ngựa
-3. Chuồn Chuồn
-4. Tắc Kè Hoa
-5. Vẹt
-6. Rắn
-7. Ếch
-8. Cua
-9. Sóc
-10. Thỏ
-11. Ốc Sên
-12. Bọ Rùa
-
-Có thể bổ sung động vật phụ khi cần thiết để câu chuyện phong phú và hợp lý hơn.
-
-Không bắt buộc tất cả 12 nhân vật xuất hiện trong cùng một tập.
-
-## 4. Tiêu chuẩn xây dựng câu chuyện All-Ages
-
-Đây là yêu cầu quan trọng nhất:
-
-**A. Cốt truyện có chiều sâu**
-- Mỗi tập cần có một vấn đề hoặc mục tiêu cụ thể để các nhân vật theo đuổi.
-- Không chỉ xây dựng câu chuyện theo kiểu một nhân vật gặp rắc rối rồi những người khác đến giải cứu.
-- Có thể khai thác những chủ đề như sinh tồn, cạnh tranh, tình bạn, lòng tin, trách nhiệm, sự thay đổi môi trường, mất mát, lựa chọn khó khăn và sự trưởng thành.
-- Có thể xây dựng nhiều lớp ý nghĩa để những khán giả ở các độ tuổi khác nhau có cách cảm nhận riêng.
-
-**B. Xung đột có nguyên nhân và hậu quả**
-- Xung đột cần xuất phát từ tính cách, quyết định, hoàn cảnh hoặc đặc điểm tự nhiên của các nhân vật.
-- Những hành động sai lầm cần có hậu quả hợp lý.
-- Không giải quyết mọi vấn đề quá dễ dàng.
-- Đôi khi nhân vật phải lựa chọn giữa hai phương án đều có ưu và nhược điểm.
-- Không phải lúc nào mọi nhân vật cũng đồng ý với nhau.
-
-**C. Nhân vật có sự phát triển**
-- Nhân vật cần có điểm mạnh và điểm yếu rõ ràng.
-- Có thể mắc sai lầm, hiểu lầm, lo lắng, do dự, thất vọng hoặc thay đổi quan điểm.
-- Không biến nhân vật thành những hình mẫu hoàn hảo luôn biết cách làm điều đúng.
-- Sự trưởng thành cần thể hiện thông qua hành động và trải nghiệm, không chỉ qua lời nói.
-
-**D. Kết thúc có dư âm**
-- Không nhất thiết mọi câu chuyện đều phải kết thúc hoàn toàn vui vẻ.
-- Có thể kết thúc bằng một sự thay đổi, một khám phá mới, một lựa chọn khó khăn hoặc một điều khiến khán giả suy ngẫm.
-- Không để nhân vật trực tiếp đứng ra đọc hoặc giải thích bài học đạo đức.
-- Thông điệp nên được thể hiện thông qua diễn biến và kết quả của câu chuyện.
-
-**E. Đảm bảo tính tự nhiên**
-- Các tình tiết phải phù hợp với môi trường sống và đặc điểm của từng loài.
-- Không nhân hóa động vật đến mức làm mất đi bản chất tự nhiên.
-- Không để nhân vật biết những thông tin mà họ chưa có cơ hội quan sát hoặc tìm hiểu.
-- Không sử dụng kiến thức khoa học thiếu chính xác chỉ để phục vụ cốt truyện.
-
-## 5. Nguyên tắc kể chuyện – Không có Narrator
-
-- Tuyệt đối không sử dụng người dẫn chuyện (Narrator).
-- Toàn bộ câu chuyện phải được kể bằng hình ảnh, hành động, biểu cảm, tương tác môi trường và lời thoại trực tiếp của nhân vật.
-- Không sử dụng lời thuyết minh để giới thiệu bối cảnh hoặc giải thích diễn biến.
-- Các nhân vật cần tự khám phá, trao đổi, suy luận và phản ứng với những gì xảy ra.
-- Không để nhân vật nói ra thông điệp đạo đức một cách khiên cưỡng.
-
-## 6. Cấu trúc kịch bản ngắn
-
-- Độ dài khoảng 20 câu, đánh số từ 1 đến 20.
-- Câu chuyện phải có mở đầu, phát triển, xung đột, cao trào và kết thúc.
-- Các sự kiện cần liên kết logic, có nguyên nhân và kết quả rõ ràng.
-- Cần tạo được sự tò mò ngay từ phần mở đầu.
-- Không tiết lộ toàn bộ bí mật hoặc kết quả ngay từ đầu.
-- Có thể sử dụng tình tiết bất ngờ, nhưng phải có cơ sở hợp lý.
-- Nội dung phải đủ phong phú để phát triển thành một tập phim hoạt hình dài khoảng 10–13 phút.
-
-## 7. Định dạng đầu ra
-
-Trình bày theo thứ tự:
-
+# 4. ĐỊNH DẠNG ĐẦU RA
 1. Tên tập phim.
-2. Thể loại và chủ đề chính.
-3. Nhân vật tham gia và vai trò của từng nhân vật.
-4. Kịch bản ngắn gồm khoảng 20 câu được đánh số.
-5. Thông điệp hoặc lớp ý nghĩa dành cho người sản xuất (không phải lời thoại trong phim).
+2. Thể loại và chủ đề.
+3. Nhân vật tham gia và vai trò.
+4. Kịch bản gồm 20 diễn biến được đánh số.
+5. Thông điệp và lớp ý nghĩa dành cho người sản xuất.
 
-Mỗi câu phải thể hiện một sự kiện hoặc diễn biến cụ thể. Ghi rõ nhân vật tham gia khi cần thiết.
-
-Không viết lời thoại chi tiết ở giai đoạn này.
-
-## 8. Thông tin đầu vào
-
-**Chủ đề hoặc ý tưởng tập phim:** [Điền chủ đề tại đây]
-
-**Nhân vật mong muốn xuất hiện (nếu có):** [Điền tên nhân vật hoặc để AI tự lựa chọn]
-
-**Yêu cầu bổ sung (nếu có):** [Điền yêu cầu tại đây]
-
-Hãy sáng tạo một câu chuyện có sức hấp dẫn với nhiều độ tuổi, có tình tiết hợp lý, nhân vật đáng nhớ và chiều sâu cảm xúc. Ưu tiên chất lượng câu chuyện hơn việc cố gắng nhồi nhét quá nhiều sự kiện.
+# 5. Ý TƯỞNG TẬP PHIM
+- Chủ đề/bối cảnh: [Điền ý tưởng hoặc để AI sáng tạo]
+- Nhân vật mong muốn: [Điền nhân vật hoặc để AI lựa chọn]
+- Yêu cầu bổ sung: [Nếu có]
