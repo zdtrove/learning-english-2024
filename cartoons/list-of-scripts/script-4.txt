@@ -1,722 +1,1126 @@
-Mình sẽ phát triển thành kịch bản chi tiết cho **Tập 3 – Bí Mật Bên Trong Thân Cây Mục**, giữ đúng hướng chúng ta vừa thống nhất.
+Mình sẽ viết thành kịch bản chi tiết hoàn chỉnh cho tập 3, dựa trên phiên bản 20 phân đoạn vừa thống nhất. Mình giữ phong cách phiêu lưu, khám phá thiên nhiên, có những khoảnh khắc hài hước nhẹ và cao trào vừa đủ. Đặc biệt, đàn sinh vật bên trong thân cây sẽ được thể hiện bằng hành vi tự nhiên, không nhân cách hóa hay biến chúng thành một xã hội thu nhỏ.
 
-Mình chọn 4 nhân vật chính: Dế, Sóc, Bọ Ngựa và Ốc Sên. Ngoài ra sẽ có một đàn sinh vật nhỏ sống bên trong thân cây, gồm bọ gỗ, cuốn chiếu và bọ cánh cứng. Những sinh vật này không phải nhân vật cần giải cứu, mà là những cư dân đã quen thuộc với môi trường sống của mình.
-
-Mình cũng sẽ chú trọng phần hình ảnh, chuyển động, góc máy và lời thoại để sau này bạn có thể dùng kịch bản làm cơ sở dựng cảnh trong Krita và Moho.
-
-# TẬP 3: BÍ MẬT BÊN TRONG THÂN CÂY MỤC
+# **TẬP 3: BÍ MẬT BÊN TRONG THÂN CÂY MỤC**
 
 **Thể loại:** Phiêu lưu – Khám phá – Thiên nhiên – Tình bạn
 
 **Thời lượng dự kiến:** 10–13 phút
 
-**Bối cảnh chính:** Một thân cây cổ thụ khổng lồ đã đổ xuống từ lâu, nằm sâu trong khu rừng. Thân cây dài, đường kính rất lớn, phần ruột đã mục rỗng qua thời gian, tạo thành nhiều khoang tự nhiên và đường hầm nối tiếp nhau. Bên ngoài thân cây phủ đầy rêu, địa y và nhiều loài nấm. Bên trong là một hệ sinh thái thu nhỏ với nhiều sinh vật đang sinh sống.
+**Bối cảnh:** Một thân cây cổ thụ khổng lồ đã đổ xuống từ lâu, nằm sâu trong khu rừng. Thân cây dài và có đường kính rất lớn. Phần ruột đã mục rỗng qua thời gian, tạo thành nhiều khoang tự nhiên và đường hầm nối tiếp nhau. Bên ngoài thân cây phủ đầy rêu, địa y và nhiều loại nấm. Bên trong là môi trường sống của nhiều sinh vật nhỏ như bọ gỗ, cuốn chiếu và bọ cánh cứng.
 
-## NHÂN VẬT
+## **NHÂN VẬT**
 
-**1. Dế**
+**Dế**
 
 - Tò mò, thích khám phá những nơi mới.
 - Thường đặt nhiều câu hỏi và dễ bị thu hút bởi những điều kỳ lạ.
-- Trong tập này, Dế là người đầu tiên phát hiện ra thế giới bên trong thân cây.
+- Đôi khi hơi nóng vội, thích tự mình tìm hiểu trước khi suy nghĩ kỹ.
 
-**2. Sóc**
+**Sóc**
 
 - Nhanh nhẹn, thích tìm kiếm thức ăn.
-- Có khả năng leo trèo tốt, thường phát hiện những thứ mà các bạn khác không để ý.
-- Ban đầu khá tự tin, nhưng khi gặp môi trường lạ cũng phải học cách thích nghi.
+- Có khả năng leo trèo tốt, tự tin vào sự nhanh nhẹn của mình.
+- Đôi khi quá tự tin và chưa chú ý đến những thay đổi của môi trường.
 
-**3. Bọ Ngựa**
+**Bọ Ngựa**
 
-- Bình tĩnh, quan sát kỹ trước khi hành động.
-- Thường chú ý đến những chi tiết nhỏ và cảnh báo nguy hiểm.
-- Là người giúp cả nhóm suy nghĩ trước khi khám phá những khu vực chưa biết.
+- Bình tĩnh, cẩn thận và có khả năng quan sát tốt.
+- Thường suy nghĩ trước khi hành động.
+- Tuy nhiên, đôi khi quá tin vào suy luận của bản thân và có thể đánh giá sai tình huống.
 
-**4. Ốc Sên**
+**Ốc Sên**
 
 - Di chuyển chậm nhưng rất tinh ý.
-- Quan tâm đến độ ẩm, bề mặt và những thay đổi của môi trường.
-- Có nhiều kinh nghiệm với những nơi ẩm ướt.
+- Nhạy cảm với độ ẩm và những thay đổi nhỏ của môi trường.
+- Thường phát hiện những điều mà các bạn khác không để ý.
 
-**5. Đàn sinh vật bên trong thân cây**
+**Đàn sinh vật bên trong thân cây**
 
-- Gồm bọ gỗ, cuốn chiếu, bọ cánh cứng và một số sinh vật nhỏ khác.
-- Chúng đã sống ở thân cây từ lâu, biết những khe trú ẩn, khu vực khô ráo và những lối đi quen thuộc.
-- Không cần biến chúng thành một cộng đồng có tổ chức như con người. Chúng chủ yếu hành động theo bản năng và tập tính tự nhiên.
+Gồm bọ gỗ, cuốn chiếu, bọ cánh cứng và một số sinh vật nhỏ khác. Chúng sinh sống trong các khe gỗ, lớp mùn và những khoang rỗng. Chúng không nói chuyện mà được thể hiện thông qua những hành vi tự nhiên.
 
----
+# **KỊCH BẢN CHI TIẾT**
 
-# KỊCH BẢN CHI TIẾT
+## **CẢNH 1: PHÁT HIỆN THÂN CÂY KHỔNG LỒ**
 
-## CẢNH 1: PHÁT HIỆN THÂN CÂY KHỔNG LỒ
+**Bối cảnh:** Một khoảng rừng rộng, buổi sáng.
 
-**Bối cảnh:** Rìa một khoảng rừng rộng, buổi sáng.
+**Thời lượng:** Khoảng 1 phút.
+
+Buổi sáng trong rừng. Ánh nắng xuyên qua những tán cây, chiếu xuống lớp lá khô và những bụi cỏ thấp. Tiếng chim hót vang lên từ xa.
+
+Sóc đang chuyền qua những cành cây để tìm thức ăn. Nó nhảy từ một cành thấp xuống mặt đất, phát hiện vài quả sồi nằm gần một bụi cây.
+
+Sóc nhanh chóng nhặt một quả, phủi nhẹ lớp đất bám bên ngoài rồi quan sát xung quanh.
+
+Bỗng nó nhìn thấy một vật thể khổng lồ nằm chắn ngang phía trước.
+
+Đó là một thân cây cổ thụ đã đổ xuống từ rất lâu. Thân cây to đến mức Sóc đứng cạnh chỉ giống như một sinh vật nhỏ bé bên dưới một bức tường gỗ khổng lồ.
+
+Phần rễ cây vẫn còn lộ ra khỏi mặt đất, một số rễ lớn vươn lên như những cánh tay khô. Lớp vỏ bên ngoài bong tróc từng mảng, phủ đầy rêu xanh. Nhiều loại nấm mọc thành từng cụm trên thân cây.
+
+Sóc ngẩng đầu nhìn lên, sau đó chạy vòng quanh thân cây để quan sát.
+
+**Sóc:**\
+Ồ! Cây gì mà to thế này?
+
+Sóc nhảy lên một đoạn rễ lớn, cố nhìn về phía bên kia thân cây.
+
+**Sóc:**\
+Không biết nó dài đến đâu nhỉ?
+
+Dế đang nhảy qua những bụi cỏ gần đó, nghe thấy tiếng Sóc liền tiến lại.
+
+**Dế:**\
+Sóc! Cậu đang làm gì ở đây vậy?
+
+**Sóc:**\
+Nhìn kìa! Tớ vừa tìm thấy một cái cây khổng lồ!
+
+Dế nhìn theo hướng Sóc chỉ. Cậu ngẩng đầu lên, quan sát thân cây từ dưới lên trên.
+
+**Dế:**\
+Ôi! Nó còn lớn hơn cả những cây cổ thụ mà chúng ta từng thấy!
+
+Bọ Ngựa và Ốc Sên cũng lần lượt xuất hiện.
+
+Bọ Ngựa tiến lại gần, quan sát lớp vỏ cây đã bong tróc.
+
+**Bọ Ngựa:**\
+Thân cây này chắc đã đổ xuống từ rất lâu rồi.
+
+Ốc Sên bò đến gần một mảng rêu xanh.
+
+**Ốc Sên:**\
+Rêu mọc dày thế này. Chỗ này chắc hẳn rất ẩm.
+
+Dế nhìn thấy những cụm nấm mọc phía trên.
+
+**Dế:**\
+Nhìn kìa! Có rất nhiều nấm!
+
+Sóc nhìn lên một cụm nấm màu cam mọc thành từng tầng.
+
+**Sóc:**\
+Tớ chưa từng thấy cây nấm nào mọc trên một thân cây lớn như thế này.
+
+Cả nhóm bắt đầu tiến lại gần để quan sát.
+
+Máy quay từ từ di chuyển dọc theo thân cây khổng lồ, để lộ những mảng rêu, nấm và các khe nứt trên lớp vỏ.
+
+## **CẢNH 2: KHU VƯỜN NẤM KỲ LẠ**
+
+**Bối cảnh:** Phần thân cây gần gốc.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Cả nhóm di chuyển dọc theo thân cây.
+
+Ở một đoạn vỏ cây bong tróc, họ phát hiện rất nhiều loại nấm khác nhau.
+
+Có những cây nấm nhỏ màu trắng mọc sát bề mặt gỗ. Những cụm nấm màu cam mọc thành từng tầng giống như những chiếc quạt nhỏ. Một số cây nấm màu nâu có hình dạng tròn, mũ dày. Xa hơn là những cây nấm có màu sắc rất nổi bật.
+
+Dế tiến lại gần một cụm nấm trắng.
+
+**Dế:**\
+Những cây nấm này nhỏ thật đấy!
+
+Cậu cúi xuống quan sát một cây nấm có chiếc mũ màu vàng nhạt.
+
+**Dế:**\
+Không biết chúng có ăn được không nhỉ?
+
+Dế vừa định đưa tay chạm vào thì Bọ Ngựa lên tiếng.
+
+**Bọ Ngựa:**\
+Khoan đã! Đừng tùy tiện chạm vào hoặc ăn thử.
+
+Dế dừng lại.
+
+**Dế:**\
+Tại sao vậy?
+
+**Bọ Ngựa:**\
+Chúng ta không thể biết một cây nấm có an toàn hay không chỉ bằng cách nhìn màu sắc của nó.
+
+Ốc Sên bò đến gần một cụm nấm khác.
+
+**Ốc Sên:**\
+Những cây nấm này có hình dạng rất khác nhau. Có lẽ mỗi loại thích hợp với một điều kiện sống riêng.
+
+Sóc quan sát một cụm nấm màu cam.
+
+**Sóc:**\
+Nếu có thể nhìn thấy tất cả các loại nấm trong khu rừng thì chắc sẽ thú vị lắm!
+
+Dế nhìn về phía một khe hở lớn nằm ngay bên dưới cụm nấm.
+
+**Dế:**\
+Các cậu nhìn này! Ở đây có một khoảng trống!
+
+Cả nhóm tiến lại gần.
+
+Đó là một khe hở lớn dẫn sâu vào bên trong thân cây. Phần gỗ xung quanh đã mục rỗng, tạo thành một lối vào tự nhiên.
+
+Dế cúi xuống nhìn vào bên trong.
+
+**Dế:**\
+Hình như bên trong có một cái hang!
+
+Sóc lập tức tiến lại.
+
+**Sóc:**\
+Để tớ xem!
+
+Sóc nhặt một quả sồi nhỏ nằm gần đó rồi thả vào khe hở.
+
+Quả sồi lăn trên bề mặt gỗ, phát ra tiếng lộc cộc rồi biến mất vào bóng tối.
+
+Một âm thanh vọng lại từ bên trong.
+
+Cả nhóm nhìn nhau.
+
+**Dế:**\
+Bên trong rộng hơn chúng ta tưởng đấy!
+
+## **CẢNH 3: BƯỚC VÀO THẾ GIỚI BÊN TRONG**
+
+**Bối cảnh:** Lối vào và khoang đầu tiên bên trong thân cây.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Dế tiến lại gần cửa vào.
+
+Bọ Ngựa quan sát lớp gỗ xung quanh.
+
+**Bọ Ngựa:**\
+Hãy cẩn thận. Một số phần gỗ đã mục và có thể không còn chắc chắn.
+
+Sóc nhìn vào bên trong.
+
+**Sóc:**\
+Tớ có thể đi trước. Tớ sẽ tìm một lối đi thuận tiện hơn.
+
+Sóc nhanh chóng chui vào.
+
+Dế theo ngay phía sau.
+
+**Dế:**\
+Đợi tớ với!
+
+Bọ Ngựa và Ốc Sên từ từ đi theo.
+
+Khi tiến sâu vào bên trong, ánh sáng từ cửa vào dần yếu đi.
+
+Máy quay mở rộng, để lộ một khoang rỗng rất lớn. Phần ruột thân cây đã bị phân hủy qua thời gian, tạo thành những vách gỗ cong và nhiều đường hầm tự nhiên.
+
+Một số rễ cây khô vẫn còn bám vào vách. Những khe nứt nhỏ cho phép ánh sáng từ bên ngoài chiếu vào thành từng vệt.
+
+Dế ngước nhìn lên.
+
+**Dế:**\
+Không thể tin được! Bên trong lại rộng đến thế này!
+
+Sóc nhảy lên một đoạn rễ cây khô.
+
+**Sóc:**\
+Có cả những lối đi ở phía trên nữa!
+
+Ốc Sên quan sát một lớp rêu mọc trên vách.
+
+**Ốc Sên:**\
+Bên trong này ẩm hơn bên ngoài rất nhiều.
+
+Bọ Ngựa nhìn quanh.
+
+**Bọ Ngựa:**\
+Thân cây này đã trở thành nơi trú ẩn của rất nhiều sinh vật.
+
+Dế quay đầu nhìn về phía sâu hơn.
+
+**Dế:**\
+Vậy chúng ta thử khám phá thêm nhé!
+
+Cả nhóm tiếp tục tiến vào khoang trung tâm.
+
+## **CẢNH 4: NHỮNG CHUYỂN ĐỘNG TRONG BÓNG TỐI**
+
+**Bối cảnh:** Khoang trung tâm.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Dế đang đi phía trước thì đột nhiên dừng lại.
+
+Một chuyển động nhỏ xuất hiện phía sau một mảng gỗ mục.
+
+Dế nhìn chằm chằm vào đó.
+
+**Dế:**\
+Khoan đã! Hình như có thứ gì đang di chuyển!
+
+Sóc lập tức quay lại.
+
+**Sóc:**\
+Ở đâu?
+
+Dế chỉ vào khe gỗ.
+
+Một con bọ gỗ nhỏ từ từ bò ra, sau đó biến mất vào một khe khác.
+
+Dế tiến lại gần hơn.
+
+**Dế:**\
+Là một con bọ nhỏ!
+
+Một vài con khác bắt đầu xuất hiện. Chúng bò qua lớp gỗ mục, len lỏi giữa những khe hẹp.
+
+Xa hơn, một con cuốn chiếu đang di chuyển chậm rãi trên bề mặt gỗ.
+
+**Sóc:**\
+Ở đây có rất nhiều sinh vật!
+
+Bọ Ngựa quan sát kỹ.
+
+**Bọ Ngựa:**\
+Chúng có vẻ đã sống ở đây từ lâu.
+
+Ốc Sên nhìn theo một con bọ gỗ đang chui vào khe.
+
+**Ốc Sên:**\
+Có lẽ những khe gỗ này chính là nơi trú ẩn của chúng.
+
+Dế cúi xuống, cố nhìn rõ hơn.
+
+Một con bọ gỗ bất ngờ co người lại khi nhận thấy Dế đến gần.
+
+Dế giật mình lùi lại.
+
+**Dế:**\
+Ồ! Tớ làm nó sợ rồi!
+
+Sóc bật cười.
+
+**Sóc:**\
+Cậu còn lớn hơn nó rất nhiều mà!
+
+Dế nhìn Sóc.
+
+**Dế:**\
+Nếu cậu ở trong một cái hang tối mà có một sinh vật khổng lồ đột nhiên xuất hiện trước mặt, cậu cũng sẽ sợ thôi!
+
+Sóc suy nghĩ một chút rồi gật đầu.
+
+**Sóc:**\
+Ừm... cũng đúng!
+
+Cả nhóm tiếp tục quan sát từ một khoảng cách vừa phải để không làm phiền đàn sinh vật.
+
+## **CẢNH 5: CUỘC SỐNG BÊN TRONG THÂN CÂY**
+
+**Bối cảnh:** Những đường hầm và khoang nhỏ bên trong.
 
 **Thời lượng:** Khoảng 1 phút 15 giây.
 
-**Hình ảnh và hành động:**
+Máy quay lần lượt theo dõi những sinh vật nhỏ đang hoạt động.
 
-Mở đầu bằng một góc máy toàn cảnh khu rừng. Ánh nắng buổi sáng xuyên qua những tán cây, những chiếc lá khẽ lay động trong gió.
+Một nhóm bọ gỗ bò dưới lớp vỏ cây bong tróc. Một con cuốn chiếu di chuyển qua một đoạn gỗ mềm. Một con bọ cánh cứng đang trèo lên vách gỗ.
 
-Máy quay từ từ di chuyển xuống mặt đất, đi qua những bụi cỏ, rễ cây và những tảng đá phủ rêu.
-
-Ở phía xa xuất hiện một vật thể khổng lồ nằm ngang giữa khu rừng.
-
-Đó là một thân cây cổ thụ đã đổ xuống từ rất lâu.
-
-Thân cây to đến mức phần đường kính lớn hơn nhiều lần chiều cao của những nhân vật. Một số rễ cây vẫn còn lộ ra khỏi mặt đất. Lớp vỏ bên ngoài bong tróc, phủ đầy rêu xanh. Những cụm nấm mọc trên thân cây, có cụm nhỏ màu trắng, cụm khác màu vàng cam và nâu.
-
-Sóc đang chuyền từ một cành cây xuống mặt đất. Nó phát hiện một số quả sồi nằm gần thân cây.
-
-**Sóc:**\
-Ồ! Có quả sồi ở đây!
-
-Sóc nhảy xuống, nhặt một quả sồi rồi nhìn quanh.
-
-Nó nhận ra phía trước có một thân cây rất lớn.
-
-**Sóc:**\
-Ủa? Cây gì mà to thế này?
-
-Dế từ bụi cỏ gần đó nhảy ra.
+Dế nhìn theo đầy thích thú.
 
 **Dế:**\
-Sóc! Cậu tìm thấy gì vậy?
+Chúng làm gì ở đây vậy?
 
-**Sóc:**\
-Nhìn kìa! Tớ chưa từng thấy thân cây nào lớn như vậy!
+Một con bọ gỗ bò ra khỏi khe gần đó.
 
-Dế nhìn theo hướng Sóc chỉ. Cậu ngẩng đầu lên, quan sát từ gốc đến phần thân kéo dài phía xa.
+**Bọ gỗ:**\
+Chúng tôi đang tìm thức ăn.
+
+Dế hơi bất ngờ khi thấy con bọ gỗ tiến lại gần.
 
 **Dế:**\
-Nó giống như một ngọn đồi bằng gỗ vậy!
+Các cậu sống ở đây sao?
 
-Bọ Ngựa và Ốc Sên cũng tiến đến.
+**Bọ gỗ:**\
+Đúng vậy. Thân cây này đã là nơi trú ẩn của chúng tôi từ rất lâu rồi.
 
-Bọ Ngựa quan sát lớp vỏ cây đã bong tróc.
+Sóc nhìn quanh.
+
+**Sóc:**\
+Nhưng ở đây tối và có rất nhiều khe nhỏ. Các cậu không thấy khó chịu sao?
+
+**Bọ gỗ:**\
+Chúng tôi đã quen với môi trường này. Những phần gỗ mục và lớp mùn cung cấp thức ăn cho nhiều sinh vật.
+
+Bọ Ngựa nhìn một mảng gỗ đang phân hủy.
 
 **Bọ Ngựa:**\
-Có vẻ thân cây này đã nằm ở đây rất lâu rồi.
+Nấm và các sinh vật phân hủy cũng góp phần làm thân cây biến đổi theo thời gian.
 
-Ốc Sên bò đến gần một cụm rêu.
-
-**Ốc Sên:**\
-Rêu mọc rất dày. Chỗ này chắc hẳn ẩm ướt quanh năm.
-
-Dế nhìn thấy một cụm nấm nhỏ mọc trên thân cây.
+Dế quan sát một con cuốn chiếu đang chui qua khe gỗ.
 
 **Dế:**\
-Nhìn những cây nấm này đi! Chúng mọc khắp nơi!
+Nó có thể chui qua một khe nhỏ như vậy sao?
 
-Máy quay tiến gần vào cụm nấm. Một giọt nước nhỏ đọng trên mũ nấm rồi từ từ rơi xuống.
+Sóc nhìn theo.
 
-**Chuyển cảnh:** Máy quay di chuyển dọc theo thân cây, hướng đến một khe hở lớn ở phần gỗ đã mục.
+**Sóc:**\
+Để tớ thử xem!
 
-## CẢNH 2: CÁNH CỬA DẪN VÀO BÊN TRONG
+Sóc cúi xuống một khe hẹp, cố luồn đầu vào nhưng chiếc đuôi lớn vướng lại phía sau.
 
-**Bối cảnh:** Phần thân cây rỗng ở gần gốc.
+Sóc cố xoay người nhưng vẫn không thể chui qua.
+
+Dế bật cười.
+
+**Dế:**\
+Hình như cậu cần một chiếc đuôi nhỏ hơn đấy!
+
+Sóc vội rút đầu ra.
+
+**Sóc:**\
+Tớ chỉ đang thử xem cái khe này rộng bao nhiêu thôi!
+
+Bọ Ngựa nhìn Sóc, khẽ lắc đầu.
+
+**Bọ Ngựa:**\
+Có vẻ mỗi sinh vật đều có những lợi thế riêng. Không phải cách di chuyển nào cũng phù hợp với tất cả.
+
+Sóc nhìn con cuốn chiếu đang tiếp tục bò qua khe.
+
+**Sóc:**\
+Được rồi, tớ công nhận nó giỏi hơn tớ trong chuyện chui qua những chỗ hẹp!
+
+Cả nhóm tiếp tục khám phá.
+
+## **CẢNH 6: KHU VƯỜN NẤM BÊN TRONG**
+
+**Bối cảnh:** Một khoang rộng có nhiều nấm mọc trên các vách gỗ.
 
 **Thời lượng:** Khoảng 1 phút.
 
-**Hình ảnh và hành động:**
+Cả nhóm tiến đến một khoang khác.
 
-Dế phát hiện một khoảng tối nằm giữa lớp vỏ cây bong tróc.
+Nơi đây có nhiều cụm nấm mọc trên bề mặt gỗ mục. Một số nấm mọc thành từng tầng, số khác mọc rải rác trên những mảng gỗ ẩm.
 
-Cậu tiến lại gần, nhìn vào bên trong.
+Ánh sáng xuyên qua một khe nứt phía trên, chiếu lên các cụm nấm màu trắng, cam, nâu và vàng.
+
+Dế nhìn quanh.
 
 **Dế:**\
-Các cậu! Ở đây có một cái hang!
+Nơi này giống như một khu vườn nấm vậy!
 
-Sóc chạy đến.
-
-**Sóc:**\
-Hang à? Để tớ xem!
-
-Sóc cúi xuống nhìn. Bên trong tối và có một luồng gió nhẹ thổi ra.
+Sóc tiến đến gần một cụm nấm màu cam.
 
 **Sóc:**\
-Không giống hang của thỏ hay sóc. Hình như đây là phần ruột của thân cây.
+Nhìn chúng đẹp thật đấy!
 
-Bọ Ngựa quan sát xung quanh lối vào.
+Bọ Ngựa quan sát những sợi nấm mảnh đang lan trên bề mặt gỗ.
 
 **Bọ Ngựa:**\
-Thân cây đã mục rỗng bên trong. Nhưng chúng ta không nên chạm mạnh vào những phần gỗ yếu.
+Nấm không chỉ mọc trên thân cây. Chúng còn phát triển bên trong những phần gỗ đang phân hủy.
 
-Dế nhìn sâu vào trong. Từ khoảng tối có một ánh sáng mờ xuyên qua một khe nứt ở phía xa.
-
-**Dế:**\
-Mình muốn biết bên trong có gì.
-
-Ốc Sên nhìn lớp gỗ ẩm ở cửa vào.
+Ốc Sên nhìn một cụm nấm trắng rất nhỏ.
 
 **Ốc Sên:**\
-Chỉ cần cẩn thận thôi. Những chỗ gỗ này có vẻ rất mềm.
+Có những cây nấm nhỏ đến mức nếu không chú ý, chúng ta sẽ không nhận ra.
 
-Sóc nhìn vào bên trong rồi quay sang các bạn.
-
-**Sóc:**\
-Vậy chúng ta cùng vào nhé?
-
-Bọ Ngựa gật đầu.
-
-**Bọ Ngựa:**\
-Đi chậm và quan sát trước khi đặt chân.
-
-Cả nhóm lần lượt tiến vào.
-
-Máy quay đặt phía sau nhóm nhân vật, nhìn theo khi họ đi từ vùng sáng bên ngoài vào không gian tối bên trong thân cây.
-
-Ánh sáng phía sau dần nhỏ lại.
-
-## CẢNH 3: THẾ GIỚI ẨN BÊN TRONG THÂN CÂY
-
-**Bối cảnh:** Khoang rỗng lớn bên trong thân cây.
-
-**Thời lượng:** Khoảng 1 phút 30 giây.
-
-**Hình ảnh và hành động:**
-
-Máy quay mở rộng, để lộ một không gian bên trong thân cây rộng hơn nhiều so với tưởng tượng.
-
-Phần ruột cây đã mục tạo thành một khoang tự nhiên. Những đường gân gỗ lớn chạy dọc theo vách. Rễ cây khô đan xen với những mảng gỗ còn chắc.
-
-Một vài khe nứt trên thân cây cho phép ánh sáng chiếu vào, tạo thành những vệt sáng giữa không gian tối.
-
-Trên bề mặt gỗ có nhiều loại nấm:
-
-- Những cụm nấm nhỏ màu trắng mọc sát mặt gỗ.
-- Những cây nấm màu cam mọc thành từng tầng.
-- Những cụm nấm nâu có hình dạng giống chiếc quạt.
-- Một số loài nấm có màu sắc nổi bật mà các nhân vật không thể biết có độc hay không.
-
-Dế nhìn quanh đầy ngạc nhiên.
+Dế nhìn thấy một cây nấm có màu sắc nổi bật nằm ở phía trước.
 
 **Dế:**\
-Không thể tin được! Bên trong lại rộng thế này!
+Cây nấm này trông rất ngon!
 
-Sóc chạy đến một đoạn rễ cây khô, nhìn lên phía trên.
-
-**Sóc:**\
-Có cả những lối đi ở trên cao nữa!
-
-Bọ Ngựa nhìn thấy một cụm nấm mọc trên vách gỗ.
+Dế tiến lại gần.
 
 **Bọ Ngựa:**\
-Thân cây này không chỉ là nơi trú ẩn. Nó còn là môi trường sống của rất nhiều sinh vật.
+Dế! Đừng ăn thử!
 
-Ốc Sên bò đến gần một cụm nấm trắng.
+Dế dừng lại.
+
+**Dế:**\
+Tớ chỉ nhìn thôi mà!
+
+**Bọ Ngựa:**\
+Tốt nhất là không nên ăn bất kỳ cây nấm nào mà chúng ta chưa biết rõ.
+
+Dế lùi lại.
+
+**Dế:**\
+Được rồi. Tớ chỉ muốn biết nó có mùi vị thế nào thôi.
+
+Ốc Sên nhìn Dế.
 
 **Ốc Sên:**\
-Những cây nấm này thích nơi ẩm ướt. Có lẽ chúng đã mọc ở đây từ rất lâu.
+Có những thứ chúng ta có thể khám phá bằng cách quan sát, không nhất thiết phải thử.
 
-Dế tiến đến một cây nấm có màu cam nổi bật.
+Dế gật đầu.
 
-**Dế:**\
-Cây nấm này đẹp thật! Không biết có ăn được không nhỉ?
+Bên ngoài, một luồng gió mạnh bắt đầu thổi qua khe nứt.
 
-**Bọ Ngựa:**\
-Đừng thử. Chúng ta không thể biết một cây nấm có ăn được hay không chỉ bằng cách nhìn màu sắc của nó.
+Một vài chiếc lá khô bị cuốn vào trong.
 
-Dế lập tức lùi lại.
+Ốc Sên chậm rãi ngẩng đầu lên.
 
-**Dế:**\
-Ừm... vậy tốt nhất là không chạm vào.
+**Ốc Sên:**\
+Các cậu có nhận thấy không? Không khí đang thay đổi.
 
-Bỗng Sóc phát hiện một chuyển động nhỏ phía sau một mảng gỗ mục.
+## **CẢNH 7: DẤU HIỆU CỦA CƠN MƯA**
 
-**Sóc:**\
-Khoan đã! Hình như có thứ gì đang di chuyển!
-
-Máy quay chuyển sang cận cảnh.
-
-Một con bọ gỗ nhỏ đang bò ra khỏi khe gỗ. Phía sau nó là nhiều con khác.
-
-Dế mở to mắt.
-
-**Dế:**\
-Ở đây có cư dân sống thật sao?
-
-## CẢNH 4: GẶP GỠ NHỮNG CƯ DÂN CỦA THÂN CÂY
-
-**Bối cảnh:** Khoang trung tâm và những khe gỗ nhỏ.
-
-**Thời lượng:** Khoảng 1 phút 30 giây.
-
-**Hình ảnh và hành động:**
-
-Máy quay theo sát đàn bọ gỗ đang di chuyển dọc theo một đường nứt trên thân cây.
-
-Một số con bò qua những mảnh gỗ mục. Một số khác chui vào khe nhỏ giữa các lớp vỏ cây.
-
-Ở gần đó, một con cuốn chiếu từ từ di chuyển qua lớp rêu. Xa hơn một chút, một con bọ cánh cứng đang bò trên một mảnh gỗ khô.
-
-Dế tiến đến gần để quan sát.
-
-**Dế:**\
-Chúng sống ở đây sao?
-
-Một con bọ gỗ dừng lại, hơi co người khi nhận thấy nhóm Dế.
-
-**Bọ gỗ:**\
-Các cậu là ai? Sao lại đến đây?
-
-**Dế:**\
-Chúng tôi chỉ tình cờ tìm thấy lối vào. Chúng tôi chưa từng biết bên trong thân cây lại có nhiều sinh vật như vậy.
-
-**Bọ gỗ:**\
-Thân cây này là nơi chúng tôi sinh sống từ lâu rồi.
-
-Sóc nhìn theo đàn bọ gỗ.
-
-**Sóc:**\
-Các cậu không sợ ở trong này tối sao?
-
-**Bọ gỗ:**\
-Chúng tôi đã quen với những khe gỗ này. Ở đây có thức ăn, độ ẩm và nhiều nơi để trú ẩn.
-
-Bọ Ngựa quan sát một con cuốn chiếu đang bò vào khe nhỏ.
-
-**Bọ Ngựa:**\
-Mỗi loài có cách sống khác nhau. Có lẽ chúng ta còn nhiều điều phải tìm hiểu.
-
-Dế nhìn về phía sâu hơn trong thân cây.
-
-**Dế:**\
-Vậy bên trong còn nhiều nơi như thế này nữa sao?
-
-**Bọ gỗ:**\
-Còn nhiều lắm. Nhưng không phải nơi nào cũng giống nhau. Có chỗ khô, có chỗ rất ẩm, và có những khe nhỏ mà các cậu khó có thể đi qua.
-
-Sóc nhìn sang Dế.
-
-**Sóc:**\
-Nghe có vẻ thú vị đấy!
-
-Cả nhóm tiếp tục quan sát đàn sinh vật.
-
-Máy quay chuyển sang góc rộng, thể hiện các sinh vật nhỏ đang hoạt động trong một không gian rộng lớn.
-
-## CẢNH 5: KHÁM PHÁ SÂU HƠN
-
-**Bối cảnh:** Một khoang khác bên trong thân cây.
+**Bối cảnh:** Khoang trung tâm, gần những khe nứt thông ra bên ngoài.
 
 **Thời lượng:** Khoảng 1 phút.
 
-**Hình ảnh và hành động:**
+Ốc Sên bò đến gần một khe nứt trên vách gỗ.
 
-Nhóm Dế đi theo một lối gỗ tự nhiên dẫn đến khoang bên trong.
-
-Ở đây có nhiều rễ cây khô chạy dọc theo vách. Một số đoạn gỗ bị phân hủy tạo thành lớp mùn mềm.
-
-Dế nhìn thấy một đàn bọ gỗ đang tập trung dưới một mảng vỏ cây.
-
-**Dế:**\
-Chúng đang làm gì vậy?
-
-**Bọ gỗ:**\
-Chúng tôi đang tìm thức ăn trong lớp gỗ đã mục.
-
-Dế quan sát kỹ.
-
-**Dế:**\
-Vậy gỗ mục cũng có thể trở thành thức ăn của các cậu à?
-
-**Bọ gỗ:**\
-Đúng vậy. Những phần gỗ mục và chất hữu cơ phân hủy là nguồn thức ăn của nhiều sinh vật ở đây.
-
-Bọ Ngựa nhìn một cụm nấm đang mọc trên một phần gỗ mềm.
-
-**Bọ Ngựa:**\
-Nấm cũng góp phần phân hủy thân cây. Sau thời gian dài, thân cây sẽ dần biến đổi thành những chất dinh dưỡng cho môi trường xung quanh.
-
-Ốc Sên nhìn lên phía trên.
+Một luồng gió mát thổi qua.
 
 **Ốc Sên:**\
-Có nhiều khe thông với bên ngoài. Chắc hẳn không khí và nước cũng có thể đi vào từ đó.
+Không khí ẩm hơn lúc nãy rất nhiều.
 
-Bỗng một tiếng gió mạnh thổi qua khe nứt.
+Dế nhìn ra bên ngoài qua khe nứt.
 
-Một vài chiếc lá khô ở gần cửa vào bị cuốn vào bên trong.
+Bầu trời đã chuyển màu xám. Những tán cây phía xa bắt đầu rung mạnh.
 
-Sóc ngẩng đầu nhìn.
+**Dế:**\
+Hình như trời sắp mưa rồi!
+
+Sóc nhìn ra ngoài.
 
 **Sóc:**\
-Gió bên ngoài mạnh lên rồi!
+Chúng ta nên quay về trước khi mưa lớn.
 
-Dế nhìn về phía cửa vào. Ánh sáng bên ngoài đã thay đổi, bầu trời dường như tối hơn.
+Bọ Ngựa quan sát các khe thông khí trong thân cây.
 
-## CẢNH 6: CƠN MƯA BẤT NGỜ
+**Bọ Ngựa:**\
+Có lẽ chúng ta nên tìm hiểu xem nước có thể chảy vào đây từ những vị trí nào.
+
+Dế nhìn về phía một đường hầm sâu hơn.
+
+**Dế:**\
+Nhưng chúng ta vẫn chưa khám phá hết bên trong mà!
+
+Sóc nhìn Dế.
+
+**Sóc:**\
+Cậu còn muốn đi sâu hơn nữa sao?
+
+**Dế:**\
+Chúng ta đã đến tận đây rồi. Chỉ xem thêm một chút thôi!
+
+Bọ Ngựa hơi do dự.
+
+**Bọ Ngựa:**\
+Chúng ta có thể đi thêm một đoạn, nhưng phải chú ý thời tiết.
+
+Cả nhóm tiếp tục di chuyển về phía một khoang sâu hơn.
+
+## **CẢNH 8: CƠN MƯA ẬP ĐẾN**
 
 **Bối cảnh:** Bên trong thân cây, gần một khe nứt lớn.
 
-**Thời lượng:** Khoảng 1 phút 15 giây.
+**Thời lượng:** Khoảng 1 phút.
 
-**Hình ảnh và hành động:**
+Một tiếng sấm vang lên.
 
-Một tiếng sấm vang lên từ xa.
+Máy quay chuyển ra bên ngoài thân cây. Những giọt mưa đầu tiên rơi xuống lớp vỏ cây. Gió thổi mạnh khiến các tán lá rung chuyển.
 
-Máy quay chuyển ra bên ngoài thân cây. Những tán lá bắt đầu rung mạnh. Gió thổi qua khu rừng.
+Chỉ trong chốc lát, mưa bắt đầu trút xuống dày đặc.
 
-Những giọt mưa đầu tiên rơi xuống lớp vỏ cây.
-
-Sau đó, mưa ngày càng nặng hạt.
-
-Bên trong thân cây, Dế và các bạn nghe thấy tiếng mưa rơi dồn dập.
+Bên trong thân cây, Dế và các bạn nghe thấy tiếng mưa rơi.
 
 **Sóc:**\
-Có vẻ trời sắp mưa lớn rồi!
+Mưa lớn thật rồi!
+
+Dế nhìn về phía cửa vào.
 
 **Dế:**\
-Chúng ta nên quay ra ngoài thôi!
+Chúng ta quay lại thôi!
 
-Bọ Ngựa nhìn về phía cửa vào.
+Cả nhóm bắt đầu di chuyển.
 
-**Bọ Ngựa:**\
-Chờ đã. Mưa đang rất lớn. Chúng ta cần quan sát xem nước có chảy vào đây không.
+Bỗng một giọt nước rơi xuống ngay trước mặt Dế.
 
-Một dòng nước nhỏ bắt đầu chảy qua khe nứt trên vách gỗ.
+Dế ngẩng đầu.
 
-Nước từ từ trượt xuống theo đường gân gỗ rồi nhỏ giọt xuống nền.
+Một dòng nước nhỏ đang chảy qua khe nứt trên trần khoang.
 
 Ốc Sên tiến lại gần.
 
 **Ốc Sên:**\
 Nước đang chảy vào bên trong!
 
-Một vài giọt nước rơi xuống gần nhóm nhân vật.
+Những giọt nước tiếp tục rơi xuống. Chúng chảy dọc theo các đường gân gỗ rồi đọng lại ở những chỗ lõm.
 
-Máy quay chuyển sang đàn sinh vật nhỏ.
+Máy quay chuyển xuống khu vực thấp.
 
-Ngay khi những giọt nước đầu tiên chạm vào khu vực sinh sống, đàn bọ gỗ bắt đầu di chuyển.
+Nước bắt đầu tích tụ thành những vũng nhỏ.
 
-Một số con nhanh chóng bò lên phần gỗ cao hơn. Những con khác chui sâu vào các khe nhỏ.
+Một vài mảnh gỗ mục bị dòng nước cuốn đi.
 
-Một con cuốn chiếu cuộn người lại khi một dòng nước nhỏ chảy ngang qua.
-
-Dế nhìn theo đầy ngạc nhiên.
-
-**Dế:**\
-Sao chúng lại di chuyển nhanh như vậy?
-
-Bọ gỗ quay lại.
-
-**Bọ gỗ:**\
-Mưa lớn thường khiến nước tràn vào một số khu vực thấp. Chúng tôi cần tìm nơi khô ráo hơn.
-
-Sóc nhìn xuống nền gỗ đang bắt đầu ướt.
+Sóc nhìn quanh.
 
 **Sóc:**\
-Vậy chúng ta cũng phải tìm chỗ trú thôi!
+Lúc nãy chỗ này đâu có nước!
 
-## CẢNH 7: HỌC CÁCH THÍCH NGHI
-
-**Bối cảnh:** Các khoang và đường hầm bên trong thân cây.
-
-**Thời lượng:** Khoảng 1 phút 45 giây.
-
-**Hình ảnh và hành động:**
-
-Nước mưa tiếp tục chảy qua một số khe nứt.
-
-Một phần nền gỗ thấp bắt đầu đọng nước. Những giọt nước rơi từ trần khoang xuống tạo thành những vòng tròn nhỏ trên mặt nước.
-
-Nhóm Dế đứng ở một khu vực tương đối cao.
-
-Sóc nhìn quanh, có vẻ không biết nên đi đâu.
-
-**Sóc:**\
-Chúng ta nên tìm đường nào đây?
-
-Dế nhìn về phía đàn bọ gỗ.
-
-**Dế:**\
-Hay chúng ta thử xem chúng đang đi đâu?
-
-Bọ Ngựa quan sát hướng di chuyển của các sinh vật.
+Bọ Ngựa quan sát dòng nước.
 
 **Bọ Ngựa:**\
-Đó là một ý hay. Chúng đã sống ở đây lâu hơn chúng ta rất nhiều.
+Mưa đã làm thay đổi môi trường bên trong thân cây. Chúng ta cần tìm một nơi khác để trú.
 
-Cả nhóm bắt đầu theo dõi đàn sinh vật, nhưng không tiến quá gần để làm chúng hoảng sợ.
+## **CẢNH 9: ĐÀN SINH VẬT DI CHUYỂN**
 
-Máy quay lần lượt thể hiện những cách thích nghi khác nhau:
+**Bối cảnh:** Các khe gỗ và khoang thấp.
 
-- Một nhóm bọ gỗ bò lên phần gỗ cao và khô hơn.
-- Một con cuốn chiếu tìm đến khe nhỏ nằm sâu trong vách.
-- Một con bọ cánh cứng bò lên mặt dưới của một mảng vỏ cây còn chắc.
-- Một số sinh vật khác di chuyển khỏi vùng nền thấp đang đọng nước.
+**Thời lượng:** Khoảng 1 phút.
 
-Ốc Sên quan sát một lớp rêu ở phía trên.
+Khi nước bắt đầu chảy vào khoang thấp, những sinh vật nhỏ nhanh chóng di chuyển.
 
-**Ốc Sên:**\
-Ở phía trên có một vùng ít bị nước chảy qua hơn.
+Một nhóm bọ gỗ bò lên phần gỗ cao hơn.
+
+Một con cuốn chiếu từ từ chui vào một khe hẹp nằm sâu trong vách.
+
+Một con bọ cánh cứng trèo lên mặt dưới của một mảng vỏ cây còn chắc chắn.
 
 Dế nhìn theo.
 
 **Dế:**\
-Nhưng làm sao chúng ta lên đó được?
+Chúng đang đi đâu vậy?
 
-Bọ Ngựa chỉ vào một đoạn rễ cây khô chạy dọc theo vách.
+Sóc nhìn những sinh vật đang di chuyển.
+
+**Sóc:**\
+Có vẻ chúng biết chỗ nào an toàn hơn!
+
+Bọ Ngựa quan sát.
 
 **Bọ Ngựa:**\
-Có thể đi theo đoạn rễ này. Nhưng phải kiểm tra xem nó có chắc chắn không.
+Chúng đã sống ở đây lâu hơn chúng ta. Có lẽ chúng biết những nơi ít bị nước tràn vào.
 
-Sóc nhanh nhẹn leo lên trước, thử đặt chân lên một phần rễ.
-
-**Sóc:**\
-Chỗ này vẫn chắc!
-
-Sóc quay lại nhìn các bạn.
-
-**Sóc:**\
-Các cậu có thể lên được!
-
-Dế bắt đầu leo theo. Tuy nhiên, cậu nhận ra một vài đoạn rễ quá dốc.
-
-Ốc Sên không thể di chuyển nhanh như các bạn.
-
-Dế quay lại.
+Dế nhìn một con bọ gỗ đang bò lên vách.
 
 **Dế:**\
-Ốc Sên, cậu có ổn không?
+Vậy chúng ta cũng nên tìm một nơi như thế.
+
+Sóc nhìn xuống nền gỗ đang ướt.
+
+**Sóc:**\
+Nhưng chúng ta đâu biết phải đi đường nào!
+
+Ốc Sên quan sát một khe nhỏ ở phía bên trái.
 
 **Ốc Sên:**\
-Tớ sẽ đi chậm thôi. Đừng lo.
-
-Bọ Ngựa tìm một đoạn vỏ cây nằm nghiêng, tạo thành một lối đi ít dốc hơn.
-
-**Bọ Ngựa:**\
-Chúng ta có thể đi qua đây. Đừng vội.
-
-Cả nhóm từ từ di chuyển đến một khoang cao hơn.
-
-## CẢNH 8: NƠI TRÚ ẨN AN TOÀN
-
-**Bối cảnh:** Một khoang cao bên trong thân cây, có khe thông ra ngoài.
-
-**Thời lượng:** Khoảng 1 phút 15 giây.
-
-**Hình ảnh và hành động:**
-
-Nhóm Dế đến được một khoang cao hơn.
-
-Nơi này không hoàn toàn khô ráo, nhưng nước mưa không chảy trực tiếp vào. Một phần ánh sáng xám từ bên ngoài xuyên qua khe nứt, chiếu lên những mảng gỗ và rêu.
-
-Ở đây, một số sinh vật nhỏ cũng đang trú ẩn.
-
-Dế nhìn xuống khu vực thấp hơn. Nước vẫn tiếp tục nhỏ giọt.
-
-**Dế:**\
-Thì ra chỉ cần lên cao hơn một chút là có thể tránh được dòng nước.
+Có thể chúng ta nên quan sát trước khi quyết định.
 
 Bọ Ngựa gật đầu.
 
 **Bọ Ngựa:**\
-Nhưng không phải nơi nào cao cũng an toàn. Chúng ta vẫn cần quan sát xem nước có tiếp tục chảy vào hay không.
+Đúng vậy. Chúng ta không nên vội vàng.
 
-Ốc Sên nhìn một con bọ gỗ đang chui vào khe nhỏ.
+## **CẢNH 10: LỰA CHỌN SAI LẦM**
 
-**Ốc Sên:**\
-Mỗi loài dường như đều có một nơi trú ẩn phù hợp với mình.
+**Bối cảnh:** Một khoang gỗ cao hơn bên trong thân cây.
 
-Bọ gỗ xuất hiện gần đó.
+**Thời lượng:** Khoảng 1 phút.
 
-**Bọ gỗ:**\
-Đúng vậy. Chúng tôi không thể tránh mưa hoàn toàn. Nhưng chúng tôi biết những nơi ít bị nước tràn vào.
+Bọ Ngựa nhìn thấy một khoang nằm cao hơn khu vực hiện tại.
 
-Sóc nhìn xuống những sinh vật đang di chuyển.
-
-**Sóc:**\
-Các cậu đã quen với những cơn mưa như thế này rồi sao?
-
-**Bọ gỗ:**\
-Mưa vẫn luôn đến. Mỗi lần như vậy, chúng tôi lại tìm những nơi phù hợp hơn để trú ẩn.
-
-Dế nhìn ra khe sáng.
-
-**Dế:**\
-Lúc đầu tớ nghĩ chỉ cần tìm được một nơi mới là có thể khám phá mọi thứ ở đó.
-
-Dế quay sang các bạn.
-
-**Dế:**\
-Nhưng hóa ra muốn sống ở một nơi, chúng ta còn phải hiểu nó nữa.
-
-Bọ Ngựa mỉm cười nhẹ.
+Nó được bao quanh bởi những đoạn rễ cây lớn, trông có vẻ chắc chắn.
 
 **Bọ Ngựa:**\
-Đó cũng là điều mà chúng ta đang học.
-
-## CẢNH 9: SAU CƠN MƯA
-
-**Bối cảnh:** Bên trong và bên ngoài thân cây, sau khi mưa ngớt.
-
-**Thời lượng:** Khoảng 1 phút 15 giây.
-
-**Hình ảnh và hành động:**
-
-Tiếng mưa dần nhỏ lại.
-
-Những giọt nước cuối cùng rơi xuống từ các khe nứt.
-
-Ánh sáng bên ngoài bắt đầu sáng hơn.
-
-Máy quay chuyển ra bên ngoài thân cây.
-
-Những chiếc lá phủ đầy nước. Rêu trên thân cây trở nên xanh đậm hơn. Những giọt nước đọng trên các cụm nấm lấp lánh dưới ánh sáng.
-
-Bên trong thân cây, nhóm Dế bắt đầu di chuyển trở lại khu vực trung tâm.
-
-Đàn sinh vật nhỏ cũng dần xuất hiện từ những khe trú ẩn.
-
-Một vài con bò xuống những phần gỗ thấp hơn. Những con khác tiếp tục tìm kiếm thức ăn.
+Khu vực đó cao hơn. Có lẽ nước sẽ khó chảy tới.
 
 Sóc nhìn theo.
 
 **Sóc:**\
-Mọi thứ lại trở về như cũ rồi!
+Vậy chúng ta lên đó thôi!
 
-Bọ Ngựa nhìn xuống nền gỗ.
+Cả nhóm bắt đầu di chuyển.
 
-**Bọ Ngựa:**\
-Không hoàn toàn đâu. Nước đã làm thay đổi một số khu vực. Nhưng những sinh vật ở đây biết cách thích nghi.
+Sóc nhanh chóng leo lên một đoạn rễ cây. Dế và Bọ Ngựa theo sau. Ốc Sên di chuyển chậm hơn.
 
-Ốc Sên bò qua một mảng rêu còn đọng nước.
+Khi đến gần khoang, họ phát hiện phần gỗ phía trên có một khe nứt lớn.
 
-**Ốc Sên:**\
-Môi trường luôn thay đổi. Có lẽ vì thế mà những sinh vật sống ở đây phải luôn biết tìm cách thích nghi.
+Một dòng nước nhỏ đang chảy qua khe đó.
 
-Dế quay sang bọ gỗ.
+Nước rơi xuống đúng khu vực mà cả nhóm định trú ẩn.
 
-**Dế:**\
-Cảm ơn các cậu đã cho chúng tôi biết về nơi này.
-
-**Bọ gỗ:**\
-Các cậu đã khám phá được khá nhiều rồi đấy.
-
-Sóc nhìn ra phía cửa vào.
+Sóc lập tức dừng lại.
 
 **Sóc:**\
-Chúng ta nên quay về thôi. Trời đã sáng hơn rồi!
+Ồ! Ở đây cũng có nước!
 
-Dế nhìn lại khoang gỗ một lần nữa.
+Dế nhìn lên.
 
 **Dế:**\
-Tớ sẽ không quên nơi này đâu.
+Chúng ta lại phải tìm chỗ khác rồi!
 
-Cả nhóm chào đàn sinh vật rồi từ từ đi về phía cửa ra.
+Bọ Ngựa quan sát khe nứt, hơi ngượng.
 
-## CẢNH 10: MỘT THẾ GIỚI VẪN TIẾP TỤC SỐNG
+**Bọ Ngựa:**\
+Có vẻ mình đã đánh giá chưa đầy đủ.
 
-**Bối cảnh:** Toàn cảnh thân cây khổng lồ, buổi chiều sau cơn mưa.
+Sóc nhìn Bọ Ngựa.
+
+**Sóc:**\
+Không sao. Ít nhất chúng ta đã biết chỗ này không phù hợp.
+
+Ốc Sên từ từ tiến lại.
+
+**Ốc Sên:**\
+Có lẽ chúng ta nên quan sát đường nước chảy trước khi chọn nơi trú.
+
+Bọ Ngựa gật đầu.
+
+**Bọ Ngựa:**\
+Đúng. Lần này chúng ta sẽ không chỉ nhìn vào độ cao của nơi đó.
+
+## **CẢNH 11: QUAN SÁT NHỮNG CƯ DÂN CỦA THÂN CÂY**
+
+**Bối cảnh:** Khoang trung tâm và các khe gỗ.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Cả nhóm quay lại một vị trí tương đối cao, nơi có thể quan sát được nhiều khu vực bên trong thân cây.
+
+Dế nhìn đàn sinh vật đang di chuyển.
+
+**Dế:**\
+Hãy xem chúng đang làm gì.
+
+Cả nhóm giữ khoảng cách và quan sát.
+
+Một nhóm bọ gỗ bò vào những khe nhỏ nằm phía sau lớp vỏ cây. Một số con khác di chuyển lên những phần gỗ khô hơn.
+
+Cuốn chiếu tìm đến một khoảng hẹp sâu trong vách.
+
+Bọ cánh cứng trèo lên những đoạn gỗ cao, tránh xa dòng nước đang chảy bên dưới.
+
+Sóc nhìn theo.
+
+**Sóc:**\
+Chúng không phải tất cả đều đi đến cùng một nơi.
+
+Bọ Ngựa quan sát kỹ.
+
+**Bọ Ngựa:**\
+Bởi vì mỗi loài có cách trú ẩn khác nhau. Có loài cần những khe nhỏ, có loài lại có thể leo lên những bề mặt cao hơn.
+
+Ốc Sên nhìn một mảng rêu phía trên.
+
+**Ốc Sên:**\
+Nhưng chúng ta vẫn cần tìm nơi phù hợp với kích thước của mình nữa.
+
+Dế nhìn quanh.
+
+**Dế:**\
+Đúng rồi. Chúng ta không thể chui vào những khe nhỏ như chúng được.
+
+Sóc gật đầu.
+
+**Sóc:**\
+Vậy chúng ta cần tìm một khoang đủ rộng, nhưng không bị nước chảy vào.
+
+Bọ Ngựa nhìn theo một đoạn rễ lớn chạy dọc theo vách.
+
+**Bọ Ngựa:**\
+Có thể có một lối đi ở phía bên kia.
+
+## **CẢNH 12: DẤU VẾT CỦA NƯỚC**
+
+**Bối cảnh:** Một đoạn đường hầm nối giữa hai khoang.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Ốc Sên bò đến gần một mảng gỗ có rêu phủ.
+
+Cậu dừng lại, quan sát những giọt nước đang chảy trên bề mặt.
+
+**Ốc Sên:**\
+Các cậu nhìn này.
+
+Dế và Bọ Ngựa tiến lại gần.
+
+Ốc Sên chỉ vào những vệt nước trên vách.
+
+**Ốc Sên:**\
+Nước đang chảy dọc theo phần gỗ này rồi đổ xuống phía dưới.
+
+Bọ Ngựa nhìn theo hướng dòng nước.
+
+**Bọ Ngựa:**\
+Đúng vậy. Nếu đi theo hướng ngược lại, có thể chúng ta sẽ tìm được một khu vực ít bị nước tác động hơn.
+
+Sóc nhìn lên một đoạn rễ cây.
+
+**Sóc:**\
+Có một lối đi ở phía trên. Tớ có thể kiểm tra trước.
+
+Sóc leo lên đoạn rễ, di chuyển chậm hơn lúc trước.
+
+Nó thử đặt chân lên một phần gỗ, sau đó quan sát xem có nước chảy qua hay không.
+
+**Sóc:**\
+Chỗ này không có dòng nước chảy trực tiếp!
+
+Dế nhìn lên.
+
+**Dế:**\
+Vậy chúng ta thử đi theo lối đó nhé!
+
+Bọ Ngựa quan sát thêm một lần nữa.
+
+**Bọ Ngựa:**\
+Hãy đi cẩn thận. Chúng ta vẫn chưa biết phía trước có gì.
+
+Cả nhóm bắt đầu di chuyển.
+
+## **CẢNH 13: CON ĐƯỜNG HẸP**
+
+**Bối cảnh:** Một đoạn rễ cây lớn chạy dọc theo vách thân cây.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Đường đi khá hẹp, một bên là vách gỗ, bên còn lại là khoảng trống dẫn xuống khoang thấp.
+
+Sóc đi phía trước, dùng móng bám vào những phần gỗ chắc.
+
+Dế đi phía sau.
+
+Bọ Ngựa quan sát các điểm bám.
+
+Ốc Sên di chuyển chậm rãi ở cuối nhóm.
+
+Một giọt nước lớn rơi xuống ngay trước mặt Dế.
+
+Dế giật mình.
+
+**Dế:**\
+Ồ! Nước lại chảy đến đây rồi!
+
+Bọ Ngựa nhìn lên.
+
+**Bọ Ngựa:**\
+Chỉ là một giọt nước từ khe phía trên. Chúng ta có thể đi tiếp nếu tránh khu vực đó.
+
+Sóc nhìn về phía trước.
+
+**Sóc:**\
+Phía trước có một khoảng trống rộng hơn!
+
+Cả nhóm tiếp tục di chuyển.
+
+Khi đến cuối đoạn đường, họ phát hiện một khoang lớn nằm sâu bên trong thân cây.
+
+Khoang này có phần nền cao hơn khu vực xung quanh. Nước mưa không chảy trực tiếp vào, chỉ có một vài giọt nước nhỏ rơi xuống từ khe nứt xa phía trên.
+
+Dế nhìn quanh.
+
+**Dế:**\
+Chúng ta tìm thấy rồi!
+
+## **CẢNH 14: NƠI TRÚ ẨN MỚI**
+
+**Bối cảnh:** Khoang cao bên trong thân cây.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Cả nhóm tiến vào khoang.
+
+Nơi đây khá yên tĩnh. Ánh sáng từ một khe nứt nhỏ chiếu xuống những mảng gỗ phủ rêu.
+
+Một số sinh vật nhỏ cũng đang trú ẩn ở đây.
+
+Sóc ngồi xuống một đoạn rễ cây khô.
+
+**Sóc:**\
+Cuối cùng cũng có thể nghỉ một chút rồi!
+
+Dế nhìn xuống khu vực thấp hơn.
+
+Nước vẫn đang chảy qua những khe gỗ, tạo thành các vũng nhỏ.
+
+**Dế:**\
+Lúc đầu tớ cứ nghĩ chỉ cần tìm được một chỗ cao là sẽ an toàn.
+
+Bọ Ngựa nhìn về phía dòng nước.
+
+**Bọ Ngựa:**\
+Nhưng chúng ta đã thấy rằng nước có thể chảy từ nhiều hướng khác nhau. Nếu không quan sát kỹ, chúng ta vẫn có thể chọn nhầm nơi trú.
+
+Ốc Sên nhìn những sinh vật nhỏ đang ẩn trong khe.
+
+**Ốc Sên:**\
+Những cư dân ở đây đã quen với việc tìm những vị trí phù hợp. Chúng không cần tìm một nơi hoàn toàn khô ráo, chỉ cần một nơi thích hợp với mình.
+
+Sóc nhìn một con bọ gỗ đang bò qua vách.
+
+**Sóc:**\
+Tớ nghĩ mình đã hiểu tại sao chúng có thể sống ở đây lâu như vậy rồi.
+
+Dế mỉm cười.
+
+**Dế:**\
+Chúng ta đã học được khá nhiều từ những sinh vật nhỏ bé này.
+
+## **CẢNH 15: CƠN MƯA DẦN NGỚT**
+
+**Bối cảnh:** Khoang cao và những đường hầm bên trong thân cây.
 
 **Thời lượng:** Khoảng 45 giây.
 
-**Hình ảnh và hành động:**
+Tiếng mưa bên ngoài bắt đầu nhỏ dần.
 
-Nhóm Dế bước ra khỏi thân cây.
+Những giọt nước từ khe nứt cũng thưa hơn.
 
-Máy quay từ từ lùi xa, để lộ toàn bộ thân cây khổng lồ nằm giữa khu rừng.
+Máy quay chuyển sang các khoang thấp. Những vũng nước nhỏ vẫn còn đọng lại trên nền gỗ.
 
-Dế dừng lại, quay đầu nhìn thân cây.
+Một số mảnh gỗ mục nổi trên mặt nước.
+
+Đàn sinh vật bắt đầu di chuyển trở lại.
+
+Một con bọ gỗ bò ra khỏi khe trú ẩn, tiếp tục tìm thức ăn.
+
+Một con cuốn chiếu từ từ di chuyển trên lớp gỗ ẩm.
+
+Dế nhìn theo.
 
 **Dế:**\
-Một thân cây đã đổ xuống từ lâu... nhưng bên trong vẫn có cả một thế giới đang sống.
+Chúng lại bắt đầu hoạt động rồi!
 
-Sóc nhìn lên những cụm nấm.
-
-**Sóc:**\
-Và chúng ta mới chỉ khám phá được một phần nhỏ thôi!
-
-Bọ Ngựa nhìn về phía khu rừng.
+Bọ Ngựa gật đầu.
 
 **Bọ Ngựa:**\
-Có lẽ còn rất nhiều điều chúng ta chưa biết.
+Môi trường đã thay đổi, nhưng chúng vẫn tiếp tục cuộc sống của mình.
 
-Ốc Sên từ từ bò theo sau.
+Sóc nhìn ra phía khe sáng.
+
+**Sóc:**\
+Có vẻ trời sắp tạnh rồi.
+
+## **CẢNH 16: THẾ GIỚI SAU CƠN MƯA**
+
+**Bối cảnh:** Khoang trung tâm.
+
+**Thời lượng:** Khoảng 1 phút.
+
+Cả nhóm bắt đầu di chuyển trở lại khu vực trung tâm.
+
+Nhiều mảng gỗ trở nên sẫm màu vì thấm nước. Những cụm nấm trông tươi hơn, các giọt nước đọng trên mũ nấm phản chiếu ánh sáng.
+
+Dế nhìn một cụm nấm nhỏ.
+
+**Dế:**\
+Sau cơn mưa, mọi thứ trông khác hẳn lúc nãy.
+
+Ốc Sên bò qua một mảng rêu.
 
 **Ốc Sên:**\
-Chỉ cần chịu khó quan sát, chúng ta sẽ tìm thấy chúng.
+Độ ẩm tăng lên khiến những khu vực này trở nên ướt hơn.
 
-Máy quay tiến gần vào một cụm nấm mọc trên thân cây.
+Bọ Ngựa nhìn một phần gỗ đang phân hủy.
 
-Một con bọ gỗ nhỏ bò ngang qua lớp rêu. Xa hơn, một con cuốn chiếu chui vào khe gỗ.
+**Bọ Ngựa:**\
+Thân cây này sẽ tiếp tục thay đổi theo thời gian. Nấm, vi sinh vật và các sinh vật nhỏ đều góp phần vào quá trình đó.
 
-Một giọt nước từ đầu mũ nấm rơi xuống lớp gỗ mục.
+Sóc nhìn quanh.
 
-Máy quay dần lùi xa, để lại hình ảnh thân cây khổng lồ giữa khu rừng.
+**Sóc:**\
+Vậy một thân cây đã đổ xuống vẫn có thể tiếp tục nuôi dưỡng rất nhiều sinh vật sao?
+
+**Bọ Ngựa:**\
+Đúng vậy. Trong tự nhiên, một thứ tưởng như đã kết thúc vẫn có thể trở thành nguồn sống cho những sinh vật khác.
+
+Dế nhìn về phía đàn bọ gỗ.
+
+**Dế:**\
+Thì ra bên trong một thân cây mục lại có cả một thế giới như vậy!
+
+## **CẢNH 17: HIỂU HƠN VỀ NHỮNG CƯ DÂN NHỎ**
+
+**Bối cảnh:** Gần lối vào thân cây.
+
+**Thời lượng:** Khoảng 45 giây.
+
+Cả nhóm quay trở lại gần lối vào.
+
+Trên đường đi, họ nhìn thấy một con bọ cánh cứng đang bò qua lớp vỏ cây. Một con cuốn chiếu chui vào khe nhỏ.
+
+Dế dừng lại quan sát.
+
+**Dế:**\
+Lúc đầu tớ cứ nghĩ những sinh vật nhỏ này chỉ tình cờ xuất hiện trong thân cây.
+
+Bọ Ngựa nhìn Dế.
+
+**Bọ Ngựa:**\
+Nhưng thực ra đây là môi trường sống của chúng.
+
+Ốc Sên tiếp lời.
+
+**Ốc Sên:**\
+Mỗi loài đều có cách tìm thức ăn, trú ẩn và thích nghi riêng.
+
+Sóc nhìn chiếc đuôi của mình rồi nhìn khe gỗ nhỏ bên cạnh.
+
+**Sóc:**\
+Có lẽ tớ không nên thử chui vào những khe nhỏ nữa!
+
+Dế bật cười.
+
+**Dế:**\
+Đúng vậy! Chiếc đuôi của cậu sẽ không đồng ý đâu!
+
+Cả nhóm bật cười.
+
+## **CẢNH 18: RỜI KHỎI THÂN CÂY**
+
+**Bối cảnh:** Cửa vào thân cây.
+
+**Thời lượng:** Khoảng 45 giây.
+
+Cả nhóm tiến đến cửa vào.
+
+Ánh sáng bên ngoài đã sáng hơn nhiều.
+
+Sóc nhảy ra trước, đứng trên một đoạn rễ cây lớn.
+
+**Sóc:**\
+Cuối cùng cũng ra ngoài rồi!
+
+Dế nhảy theo sau.
+
+**Dế:**\
+Tớ không ngờ bên trong lại rộng đến như vậy.
+
+Bọ Ngựa bước ra, nhìn lại cửa vào.
+
+**Bọ Ngựa:**\
+Chúng ta mới chỉ khám phá được một phần nhỏ của thân cây này.
+
+Ốc Sên từ từ bò ra ngoài.
+
+**Ốc Sên:**\
+Và chắc chắn bên trong vẫn còn nhiều điều thú vị.
+
+Dế quay lại nhìn các bạn.
+
+**Dế:**\
+Lần sau chúng ta có thể quay lại khám phá thêm!
+
+Sóc gật đầu.
+
+**Sóc:**\
+Nhất định rồi!
+
+## **CẢNH 19: NHỮNG ĐIỀU HỌ ĐÃ HỌC**
+
+**Bối cảnh:** Bên ngoài thân cây, sau cơn mưa.
+
+**Thời lượng:** Khoảng 45 giây.
+
+Cả nhóm đứng cạnh thân cây khổng lồ.
+
+Những giọt nước đọng trên lớp rêu xanh. Các cụm nấm trở nên nổi bật dưới ánh nắng sau mưa.
+
+Dế nhìn lại thân cây.
+
+**Dế:**\
+Trước khi vào đây, tớ chỉ nghĩ nó là một thân cây đã chết.
+
+Sóc nhìn theo.
+
+**Sóc:**\
+Nhưng bên trong lại có rất nhiều sinh vật đang sống.
+
+Bọ Ngựa tiếp lời.
+
+**Bọ Ngựa:**\
+Và mỗi loài đều có cách thích nghi với môi trường của mình.
+
+Ốc Sên nhìn một giọt nước đang rơi từ chiếc lá xuống lớp rêu.
+
+**Ốc Sên:**\
+Có lẽ chúng ta vẫn còn rất nhiều điều phải học từ thiên nhiên.
+
+Dế gật đầu.
+
+**Dế:**\
+Đúng vậy. Lần sau, tớ sẽ quan sát kỹ hơn trước khi khám phá một nơi mới.
+
+Sóc nhìn Dế rồi cười.
+
+**Sóc:**\
+Hy vọng cậu nhớ được lời mình vừa nói nhé!
+
+Dế nhìn Sóc.
+
+**Dế:**\
+Tất nhiên rồi!
+
+## **CẢNH 20: MỘT THẾ GIỚI VẪN TIẾP TỤC SỐNG**
+
+**Bối cảnh:** Toàn cảnh thân cây khổng lồ, buổi chiều.
+
+**Thời lượng:** Khoảng 30–45 giây.
+
+Máy quay từ từ lùi xa.
+
+Thân cây khổng lồ nằm giữa khu rừng, lớp rêu xanh phủ trên bề mặt. Những cụm nấm mọc dọc theo thân cây, một số giọt nước vẫn còn đọng trên mũ nấm.
+
+Máy quay tiến gần vào một khe gỗ nhỏ.
+
+Một con bọ gỗ bò ra khỏi nơi trú ẩn, tiếp tục tìm kiếm thức ăn.
+
+Một con cuốn chiếu di chuyển qua lớp mùn ẩm.
+
+Ở một khoang khác, một con bọ cánh cứng đang trèo lên phần vỏ cây.
+
+Ánh nắng chiếu qua khe nứt, làm sáng một phần không gian bên trong.
+
+Thân cây vẫn nằm yên giữa khu rừng, nhưng bên trong nó, sự sống vẫn tiếp tục diễn ra.
+
+Máy quay từ từ lùi xa, để lộ toàn bộ thân cây khổng lồ giữa những tán cây xanh.
 
 **KẾT THÚC TẬP 3.**
 
----
+# **Ý NGHĨA VÀ ĐỊNH HƯỚNG SẢN XUẤT**
 
-# Ý NGHĨA VÀ ĐỊNH HƯỚNG SẢN XUẤT
-
-## 1. Thông điệp chính
+## **1. Thông điệp chính**
 
 - Một thân cây đã chết vẫn có thể tiếp tục nuôi dưỡng sự sống.
-- Những sinh vật nhỏ bé cũng có vai trò quan trọng trong hệ sinh thái.
-- Môi trường tự nhiên luôn thay đổi, và mỗi loài có cách thích nghi riêng.
-- Khám phá không chỉ là nhìn thấy những điều mới mà còn là học cách hiểu môi trường xung quanh.
+- Những sinh vật nhỏ bé cũng đóng vai trò quan trọng trong hệ sinh thái.
+- Môi trường tự nhiên luôn thay đổi, mỗi loài có cách thích nghi riêng.
+- Không phải lúc nào chúng ta cũng hiểu rõ một môi trường mới ngay từ đầu.
+- Quan sát, học hỏi và điều chỉnh hành động quan trọng hơn việc luôn cố gắng làm theo suy đoán ban đầu.
 
-## 2. Điểm phát triển nhân vật
+## **2. Sự phát triển của nhân vật**
 
-- **Dế:** Hiểu rằng sự tò mò cần đi cùng khả năng quan sát và học hỏi.
-- **Sóc:** Nhận ra tốc độ và sự nhanh nhẹn không phải lúc nào cũng giúp giải quyết mọi tình huống.
-- **Bọ Ngựa:** Thể hiện khả năng phân tích, quan sát và đánh giá môi trường.
-- **Ốc Sên:** Chứng minh rằng sự chậm rãi và chú ý đến những thay đổi nhỏ cũng có giá trị rất lớn.
+| Nhân vật | Thay đổi trong tập                                                          |
+| -------- | --------------------------------------------------------------------------- |
+| Dế       | Học cách quan sát và không hành động quá vội vàng.                          |
+| Sóc      | Hiểu rằng sự nhanh nhẹn không phải lúc nào cũng giải quyết được mọi vấn đề. |
+| Bọ Ngựa  | Nhận ra cần kiểm chứng suy luận thay vì quá tin vào đánh giá ban đầu.       |
+| Ốc Sên   | Thể hiện giá trị của sự kiên nhẫn và khả năng chú ý đến những thay đổi nhỏ. |
 
-## 3. Các yếu tố thiên nhiên cần thể hiện chính xác
+## **3. Những điểm cần chú ý về tính tự nhiên**
 
-- Thân cây mục là môi trường sống của nhiều sinh vật phân hủy và sinh vật sử dụng gỗ mục làm nơi trú ẩn.
-- Nấm phát triển trong điều kiện phù hợp về độ ẩm và nguồn dinh dưỡng.
-- Không phải mọi loài nấm có màu sắc nổi bật đều độc; nhân vật không nên tự ý ăn nấm chưa xác định.
-- Mưa lớn có thể khiến nước chảy qua khe nứt, làm thay đổi độ ẩm và gây ngập cục bộ ở các khoang thấp.
-- Các sinh vật có những tập tính khác nhau để tránh nước và tìm nơi trú ẩn.
+- Bọ gỗ, cuốn chiếu và bọ cánh cứng nên có chuyển động phù hợp với đặc điểm từng loài.
+- Đàn sinh vật không nhất thiết phải di chuyển đồng loạt như một đội quân. Chúng nên phản ứng riêng lẻ theo tập tính tự nhiên.
+- Không phải tất cả sinh vật đều trèo lên cao khi mưa. Có loài tìm khe trú ẩn, có loài di chuyển đến những vị trí khô ráo hơn.
+- Nấm không nên được phân biệt độc hay không độc chỉ dựa vào màu sắc.
+- Thân cây nên có nhiều khoang rỗng, đường hầm và vách gỗ tự nhiên, tránh tạo cảm giác giống một ngôi nhà được xây dựng bởi con người.
 
-## 4. Những cảnh quan trọng cần đầu tư hình ảnh
+## **4. Những cảnh quan trọng cần đầu tư animation**
 
-1. Toàn cảnh thân cây cổ thụ khổng lồ nằm đổ giữa rừng.
-2. Cửa vào thân cây với lớp vỏ bong tróc và rễ cây lớn.
-3. Khoang rỗng bên trong với nhiều tầng gỗ và khe sáng.
-4. Các cụm nấm đa dạng về hình dạng, kích thước và màu sắc.
-5. Cận cảnh đàn bọ gỗ, cuốn chiếu và bọ cánh cứng.
-6. Cảnh mưa bên ngoài và nước chảy vào thân cây.
-7. Cảnh đàn sinh vật di chuyển đến nơi trú ẩn.
-8. Cảnh kết thúc với thân cây khổng lồ sau cơn mưa.
+1. Sóc phát hiện thân cây khổng lồ.
+2. Toàn cảnh thân cây và những cụm nấm.
+3. Nhóm nhân vật bước vào khoang rỗng bên trong.
+4. Đàn bọ gỗ và cuốn chiếu di chuyển trên gỗ mục.
+5. Sóc thử chui qua khe gỗ nhưng bị vướng chiếc đuôi.
+6. Những giọt mưa đầu tiên chảy qua khe nứt.
+7. Nước từ từ đọng lại ở các khoang thấp.
+8. Đàn sinh vật di chuyển đến những nơi trú ẩn.
+9. Nhóm nhân vật chọn nhầm khoang trú ẩn và phải thay đổi hướng.
+10. Cảnh kết thúc với thân cây khổng lồ sau cơn mưa.
 
-**Định hướng hình ảnh:** Tập này nên có cảm giác khám phá một thế giới tự nhiên rộng lớn. Các nhân vật chính luôn nhỏ bé khi đứng cạnh thân cây. Khi đi vào bên trong, không gian cần tạo cảm giác vừa kỳ thú vừa chân thực, không biến thân cây thành một ngôi nhà nhân tạo.
+**Ghi chú về nhịp phim:** Khi dựng hoạt hình, không cần phân bổ thời lượng bằng nhau cho 20 phân đoạn. Những cảnh khám phá và quan sát sinh vật nên có khoảng lặng để khán giả ngắm nhìn thế giới tự nhiên. Ngược lại, từ lúc mưa bắt đầu đến khi nhóm tìm được nơi trú ẩn nên có nhịp dựng nhanh hơn, tạo cảm giác biến cố đang diễn ra.
 
-## **Gợi ý quan trọng cho quá trình làm hoạt hình**
-
-Mình muốn lưu ý một điều: tập này có khá nhiều cảnh, nhưng bạn **không cần vẽ 10 background hoàn toàn khác nhau**.
-
-Có thể xây dựng một bộ tài nguyên dùng chung như sau:
-
-[ArtStation - forest & woods_Bless, Hwanggyu Kim | Fantasy landscape, Fantasy art landscapes, Environmental art](https://images.openai.com/static-rsc-4/m4Hh1o7N5HO481LrjECbWagM-Pawo88vczWjoAmlC5thWS-NK14bEwgYc-C-CExJxLCVICwHu-vDjLw1kJbaDQMQC7XgFfXvgQYbkcjHzrRNvsSL1iZ-6wqeJ7Xp69Nn2A8hi7xsxmvPXZkeokaqJyQvKMBCz9yYNPdCU8AgQtU?purpose=inline)
-
-**Background A – Bên ngoài thân cây**
-
-Dùng cho cảnh 1, 2 và 10. Có thể thay đổi camera, ánh sáng và hiệu ứng mưa.
-
-[Tree tunnel](https://images.openai.com/static-rsc-4/erzmjXCs74KV_u-UgxoA9m_OFIQi28FWgTtZEyGcsop6lmqi-C-DViQ_dqyoQPLOUqN4R6ybOLAk0pxE6Az_BHaAgGC5-LsJqRVRYOPoGQi79uEnmALuZ48xZamF9X7CTaBLxTICQdilGniPpeSeGPEDII6l_AIwuFXnC0oPPD_u9ElJT5UGrdFlKKIZIoIL?purpose=inline)
-
-**Background B – Khoang trung tâm**
-
-Dùng cho cảnh 3, 4, 5 và 9. Đây là background quan trọng nhất.
-
-[Small white mushrooms grow inside the hollow of an old decaying trunk surrounded by green moss. Light conical caps and slender stems contrast with the dark wood texture. This macro shot highlights the mysterious autumn woodland atmosphere.](https://images.openai.com/static-rsc-4/7DjyN66iqrCBsPdMvwrRxbCEmMXGTEyPAswJgUQQl7YcKuKom67IZXNzPD60Qw9XCp7_N5mZa3nhWMMLF5oQd_ZI-Rgp8JS0_bxNN_dpiOVlG8Xbz3kXl9xWQPZCfRMNEu-MLw-IUsSrV-UVNIsLxn4Zr_YTYYPUukQ0U9_G3EcpaSnYJFKNCJ3b0Oe0Q3S3?purpose=inline)
-
-**Background C – Đường hầm và khoang cao**
-
-Dùng cho cảnh 7 và 8. Tập trung vào các lối đi, rễ cây và nơi trú ẩn.
-
-[Rain Forest](https://images.openai.com/static-rsc-4/GwvUjriNsdt5SRA2iDpt2yaROwWoxZmTdaSGxt8pEbkT-dEyw7GH0mb6eI7lCioNo3I7efBcVnWq5MHhtmWh_C5ILIiNh5K8KZitXTjPohDIyIhu1Ddpwx5R2epY39fD4_WGB2hFkRDiVJsqz5iS4UFBztT53aen4waCOvR5G2L6jmgWxFwq24wyCc648OjO?purpose=inline)
-
-**Effect D – Phiên bản mưa**
-
-Tái sử dụng background B và C, thêm các layer giọt nước, dòng nước, vùng ẩm và ánh sáng thay đổi.
-
-**Theo mình, đây là một tập rất tốt để bạn luyện Moho sau khi hoàn thành phần Krita.** Đặc biệt, cảnh đàn sinh vật di chuyển và cảnh mưa có thể giúp bạn luyện animation nhiều đối tượng, chuyển động nền và camera.
-
-Quan trọng hơn, bạn sẽ xây dựng được một địa điểm có thể tái sử dụng cho nhiều tập sau, chứ không chỉ vẽ một background phục vụ riêng tập này.
+Mình nghĩ điểm đáng giữ nhất của tập này là sự tương phản giữa hai thế giới: bên ngoài là một thân cây khổng lồ tưởng như đã chết, còn bên trong là một hệ sinh thái nhỏ bé nhưng vô cùng sống động. Đây cũng chính là hình ảnh đẹp nhất để khép lại tập phim.
